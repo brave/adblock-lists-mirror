@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202611282141
+! Version: 202611282215
 ! Title: EasyPrivacy
-! Last modified: 28 Nov 2026 21:41 UTC
+! Last modified: 28 Nov 2026 22:15 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 1d13f33a1328d3056453403e60d92c0d3b8e423a
+! Commit: 6c5956af4e0bf0ebbb7f5cb8c776f6b45e2cd9c6
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -59,6 +59,7 @@
 .file-downloads.outbound-links.js
 .gatracking.js
 .gif?Log=
+.gif?puid=
 .hash.outbound-links.js
 .jp/pv?
 .jp/static/js/track.js
@@ -5310,6 +5311,7 @@ omni.soundestlink.com$image
 ||kokos.click^$third-party
 ||komtrack.com^$third-party
 ||kopsil.com^$third-party
+||krushmedia.com^$third-party
 ||ksyrium0014.com^$third-party
 ||l2.io^$third-party
 ||landingpg.com^$third-party

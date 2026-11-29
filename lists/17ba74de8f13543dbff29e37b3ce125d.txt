@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202611292202
+! Version: 202611292229
 ! Title: EasyList
-! Last modified: 29 Nov 2026 22:02 UTC
+! Last modified: 29 Nov 2026 22:29 UTC
 ! Expires: 4 days (update frequency)
-! Commit: c61deee23d7bc6b2203051b4080fe081529ffc7d
+! Commit: 4ffd270c41c18641cb193639d379849c409eb5d5
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -1028,7 +1028,7 @@ _prebid.js$script
 ! *** easylist:easylist/easylist_general_block_dimensions.txt ***
 -120-600.
 -120_600_
--120x600-
+-120x600-$image,subdocument
 -120x600.
 -120x600_
 -160-600.
@@ -27363,6 +27363,7 @@ browsershots.org#@#.advert_area
 ||eqnkinsmpktcy.online^
 ||eqocincfsnhdx.online^
 ||eqodnmjyvanim.space^
+||eqojdtfdfbtie.site^
 ||eqomybdpawjfg.site^
 ||eqoz31mx818qiil4p7tfg.cfd^
 ||eqpaulxcpirir.site^
@@ -57898,6 +57899,7 @@ browsershots.org#@#.advert_area
 ||yizjfsgpdtkpq.space^
 ||yjakwxjgjdweg.site^
 ||yjbbefafnukqy.com^
+||yjcdjgtiqhiqr.site^
 ||yjfhpbpnofkne.website^
 ||yjfivvaueahxg.space^
 ||yjflqogyltlsc.website^
@@ -75942,6 +75944,7 @@ imgbabes.com##div[style^="width:604px;"]
 interglot.com,sodapdf.com,stopmalvertising.com##div[style^="width:728px;"]
 ebay.com##div[title="ADVERTISEMENT"]
 metropcs.mobi##div[title="Advertisement"]
+zemail.me##div[wire\:name="ad-banner"]
 presearch.com##div[x-show*="_ad_click"]
 adblock-tester.com##embed[width="240"]
 staige.tv##fanpage-club-sponsor

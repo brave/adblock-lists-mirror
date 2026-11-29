@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: nLUlIYQaQ88FFYVqZy8V1w
-! Version: 202611290904
+! Checksum: dDIX2UZvwHSTRJWtFljMzg
+! Version: 202611290932
 ! Title: RU, UA, UZ, KZ
-! Last modified: 29 Nov 2026 09:04 UTC
+! Last modified: 29 Nov 2026 09:32 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -19061,7 +19061,7 @@ adblockbench.com##div[class*="ad-"][id][style*="height:"]
 rg.ru##div[class*="adBox"]
 rg.ru##div[class*="adFox"]
 agroxxi.ru##div[class*="adagro"]
-knigavuhe.org,yummy-ani.me,yummy-anime.ru,yummyani.me##div[class*="adfinity_block"]
+knigavuhe.org,yummy-ani.me,yummyani.me##div[class*="adfinity_block"]
 mayaksbor.ru,rg.ru,ruwiki.ru##div[class*="adfox"]
 svpressa.ru##div[class*="adfox_banner"]
 glavnoe.net,infotime.co##div[class*="ads-fixed"]
@@ -19679,7 +19679,7 @@ finance.ua##div[id^="banner-zone"]
 pogodavtomske.ru,sport-express.net,sport-express.ru##div[id^="bannerplace"]
 tvoemisto.tv##div[id^="bannplace"]
 kurskcity.ru##div[id^="banplace"]
-yummy-ani.me,yummy-anime.ru,yummyani.me##div[id^="bayt-"]
+yummy-ani.me,yummyani.me##div[id^="bayt-"]
 yconsult.ru##div[id^="bbq_widget_"]
 myjane.ru,stranamam.ru##div[id^="beta_place_"]
 donpress.com##div[id^="block-advertblock"]
@@ -27673,7 +27673,6 @@ spletnik.ru##.z-adblock-message
 /*.js|$script,~third-party,domain=cyberpedia.su|infopedia.su|lektsii.org|megaobuchalka.ru|poisk-ru.ru|studopedia.info|studopedia.net|studopedia.org|studopedia.su
 /a-detector/$domain=docfilms.info|green-teatv.com|vesjoloevideo.ru
 /adsblocker.js$script,domain=jakondo.ru
-/assets/ARu.$image,domain=yummy-ani.me|yummy-anime.ru|yummyani.me
 /fck-ab-code.js$domain=the-office.su
 /ggl/*$script,~third-party,domain=lektsii.org|megaobuchalka.ru|mydocx.ru|studopedia.com.ua|studopedia.net|studopedia.org|studopedia.ru|studopedia.su
 /help?ajax=1&name=about_cookie$xmlhttprequest,domain=reshuent.ru|sdamgia.ru
@@ -27724,8 +27723,8 @@ chaynikam.info##div[id^="mdl_ctnr_"]
 zazloo.ru##div[style="background: darkorange; padding: 10px;"]
 filmix.*,filmix.gg,filmix.date,filmix.life,filmix.pub,filmix.tech##.remove-sda-wrap
 rt02.ru##img[alt*="реклам"]
-yummy-ani.me,yummy-anime.ru,yummyani.me##img[src*="/assets/ARu."]
 onliner.by##img[src="https://content.onliner.by/news/1100x5616/eb7d2f564b229c0da9f39ec11eb7d529.png"]
+yummyani.me##img[src^="/assets/AdBlock"]
 au-ok.com##p[style="border:3px solid #C1FF0A;background-color:#d5d5d1;padding:10px;"]
 adblock.turtlecute.org##section ._bg-orange
 forums.overclockers.ru##tr > td[nowrap="nowrap"][style^="color: red;"][style$="font-weight: bold"]
@@ -27757,6 +27756,7 @@ forums.overclockers.ru##tr > td[nowrap="nowrap"][style^="color: red;"][style$="f
 ||webwintop.ru/wp-content/plugins/$script
 ||yagramotniy.ru/templates/edv/js/_extra/
 ||yootv.online/assets/js/player/counter.js
+||yummyani.me/assets/AdBlock
 !
 ! - Против "бесконечной загрузки страниц" -------------------------------------
 !#infiload.bookmark

@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: zpuOoYiuQR9z2oI1nYwZCg
-! Version: 202611301742
+! Checksum: YAbK02CGV/2Z9CQOljz/fQ
+! Version: 202611301814
 ! Title: EasyList Germany
-! Last modified: 30 Nov 2026 17:42 UTC
+! Last modified: 30 Nov 2026 18:14 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.github.io/
 ! Licence: https://easylist.github.io/pages/licence.html
@@ -5581,6 +5581,7 @@ golem.de##.go-info-box-container:has(.go-info-box__ad-label)
 golem.de##.go-ticker-teaser:has(.go-label--sponsored)
 allround-pc.com##.grid-full-width:has(iframe[src^="https://www.allround-pc.com/wp-json/"])
 fressnapf.de##.grid-item--product:has(> [data-qa-id="sponsored"])
+computerbild.de##.gridArea__teaserM:has(.mrecBtfContainer)
 mobiflip.de##.infinite-post:has(.adsbygoogle)
 onmeda.de##.inlinemod-item:has(.on-ad)
 aktiengram.de##.inside-right-sidebar > .gb-container:has(a[href^="https://aktiengram.de/out/"]:not(a[href="https://aktiengram.de/out/buch/"]))

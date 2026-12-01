@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: cU+46/cK23HuMlwXyEx85g
-! Version: 202612010913
+! Checksum: rrsWGgrv6Cb328EBMC8pyg
+! Version: 202612010944
 ! Title: RU, UA, UZ, KZ
-! Last modified: 01 Dec 2026 09:13 UTC
+! Last modified: 01 Dec 2026 09:44 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -19169,6 +19169,7 @@ finobzor.ru,politobzor.net,topcor.ru,topwar.ru,warfiles.ru##div[class*="ya"][cla
 finobzor.ru,politobzor.net,topcor.ru,topwar.ru,warfiles.ru##div[class*="ya"][class*="news"]
 topcraft.ru##div[class*="zebra"]
 bhf.su##div[class=""][style=""] > noindex
+meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
 sport-express.net,sport-express.ru##div[class="clearfix mb_10"]
 9tv.co.il##div[class="content_group i_frame"]
 electric-house.ru##div[class="forumbg_star"]
@@ -24204,6 +24205,7 @@ pikabu.ru#?#article:-abp-has(> .story__main > div:not([class]))
 pikabu.ru#?#article:-abp-has(> .story__main > div:only-child)
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + div[class])
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > :empty)
+pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > div > span:empty:only-child)
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :empty ~ div[class])
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :not([class]))
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ span)

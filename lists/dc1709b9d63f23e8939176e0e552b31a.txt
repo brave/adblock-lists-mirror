@@ -1871,7 +1871,7 @@ pahe.ink##^script:min-text-length(50000)
 *$xhr,redirect-rule=nooptext,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 @@*$xhr,image,script,frame,stylesheet,1p,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 @@*$ghide,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
-/\/[0-9a-z]{12}\/(?:[a-z]+\.)?[0-9a-z]+(?:\.js)?$/$script,1p,important,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
+/^https:\/\/[^\/]+\/[0-9a-z]{12}\/.+\.js(?:[?#]|$)/$script,1p,important,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 ! linegee.net,intercelestial.com,teknoasian.com##+js(aeld, DOMContentLoaded, onpopstate)
 pahe.plus##footer, .text-left, #link-view > [href], .box-main > [href]
 pahe.plus##+js(set, blurred, false)
@@ -1880,7 +1880,7 @@ linegee.net,intercelestial.com,teknoasian.com##.right-sidebar.penci_sidebar.cont
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(nowoif)
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[style*="display: block !important;"]:shadow([id])
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(set, navigator.userActivation.isActive, false)
-linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(aeld, /^(click|mousedown|mouseup|pointerdown|pointerup|touchstart|touchend)$/, /is.*Trusted/)
+linegee.net,teknoasian.com,pahe.plus##+js(aeld, /^(click|mousedown|mouseup|pointerdown|pointerup|touchstart|touchend)$/, /is.*Trusted/)
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(acs, atob, /__|aHR/)
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
 ! From Adguard
@@ -1919,4 +1919,4 @@ financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com
 @@*$ghide,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 @@.js$xhr,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 $script,1p,replace=/\['ok'\]=!!\[\]/['ok']=![]/g,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
-$script,1p,replace=/^try\{\(function\(\)\{\ntry\{window\["__s[0-9a-f]{8}__"\][\s\S]*?\n\}\)\(\)\}catch\(e\)\{\}\n(?=\/\*! jQuery)//,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com|linegee.net|pahe.plus|pahe.ink
+$script,1p,replace=/^[\s\S]+?(?=\/\*! jQuery v[^\n]*\n!function\([^)]*\)\{"use strict";"object"==typeof module)//,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com|linegee.net|pahe.plus|pahe.ink

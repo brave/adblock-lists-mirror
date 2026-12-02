@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: Vw4GcAfIHQVQ1RL0/miHEQ
-! Version: 202612021042
+! Checksum: W+cERy08GKtOxp96/XrsKA
+! Version: 202612021112
 ! Title: RU, UA, UZ, KZ
-! Last modified: 02 Dec 2026 10:42 UTC
+! Last modified: 02 Dec 2026 11:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -16918,7 +16918,8 @@ rabota24online.ru##.topright
 cinephile-online-hd.xyzy.ru##.topsbox
 baibako.tv##.topserial > a[href]
 dynamo.kiev.ua##.torba-lightbox-side-wrap
-tproger.ru##.tp-lubok-top
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
 rybolov.ee##.tp_rightblock_noframe [width="336"][height="240"]
 irad.ru##.tr-banner
 24.kz,fanforum.ru##.tradingview-widget-container
@@ -17467,7 +17468,8 @@ eanews.ru##[class^="styled__AdvLink-sc-"]
 life.ru#?#[class^="styles_title_"]:-abp-contains(Новости партнеров)
 kg-portal.ru##[class^="ten_frontrow"]
 moyskelet.ru,obrazovaka.ru##[class^="tizdiv"]
-tproger.ru##[class^="tp-new-design-"][class*="-posts__"]:empty
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 volynnews.com##[class^="view_back"]
 asienda.ru,diets.ru,mycharm.ru,myjane.ru,povarenok.ru,ptichka.ru,relook.ru,stranamam.ru##[class^="vigvam"]
 business-gazeta.ru##[class^="weather-block"] ~ div
@@ -18735,6 +18737,7 @@ esports.ru##aside a[target="_blank"][rel="noindex nofollow"]
 bessarabiainform.com##aside div[class^="a-single"]
 adme.media##aside div[style^="min-height:"]
 magtimes.info##aside img[src^="http://magtimes.info/wp-content/uploads/"]
+tproger.ru##aside ~ div:empty
 poligon.by##aside#sidebar > a[href]
 shuba.life##aside.product-block
 livesport.ru##aside.right > a[target="_blank"]
@@ -23640,8 +23643,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||tourdom.ru/_ad/
 ||tourdom.ru/_nuxt/img/*X*_$image
 ||tourister.ru/js/acrt_obs_$script
-||tproger.ru/_nuxt/Lubok
-||tproger.ru/wp-node/*/rupor/get?link=
+||tproger.ru/_tp/$xmlhttprequest
 ||tr.anidub.*/templates/Anidub/images/header_bg.
 ||track24.ru/img/bnrs
 ||trackitonline.*/pics/$object

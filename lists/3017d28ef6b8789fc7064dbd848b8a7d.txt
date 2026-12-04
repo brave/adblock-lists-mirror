@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612040622
+! Version: 202612040643
 ! Title: EasyPrivacy
-! Last modified: 04 Dec 2026 06:22 UTC
+! Last modified: 04 Dec 2026 06:43 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 83538e07aa5cde6eeba53cd2f5b1d3d505d0ce32
+! Commit: f67068d5bbecf6dabfa7ffb8c5f5ca98d645dda7
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -63,6 +63,7 @@
 .hash.outbound-links.js
 .jp/pv?
 .jp/static/js/track.js
+.js?analyticsCommon=
 .net/l.gif?
 .no/app/aas/a
 .outbound-links.file-downloads.js
@@ -13552,6 +13553,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||technorati.com/technoratimedia-pixel.js
 ||techtarget.com^*/GetCookiesWithCallback?
 ||techweb.com/beacon/
+||telegram.org/pxl
 ||telemetrics.klaviyo.com^
 ||telemetry.bydata.com^
 ||telemetry.goodlifefitness.com^
@@ -16652,6 +16654,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||hqq.tv/cdn-cgi/trace
 ||html5games.com/event/
 ||htrace.wetvinfo.com^
+||hubspot.com/api/usage-logging/
 ||huggingface.co/js/script.js
 ||hulkshare.com/ajax/tracker.php
 ||hulu.com/metricsconfig

@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: dEiC90PF6Du1w5IeukVqGA
-! Version: 202612040812
+! Checksum: 2EEnAtAvVq/Hp++D90RYYg
+! Version: 202612040832
 ! Title: RU, UA, UZ, KZ
-! Last modified: 04 Dec 2026 08:12 UTC
+! Last modified: 04 Dec 2026 08:32 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -24243,13 +24243,13 @@ livetvstream.pro,me,online##body[bgcolor] > div[id^="iframe-container"]
 $popup,domain=rstprgapipt.com|temp2cdn.link|temptcdn.com
 .link/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
 .org/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
+/6kqkl?$third-party,xmlhttprequest
 /ad-rotator/ad-list.json
 /ad-rotator/vast.xml
 /api-integration/*?unique=$third-party,xmlhttprequest
 /api-integration/ad-rotator/*$third-party,xmlhttprequest
 /api-integration/assets/*.txt?*=$third-party,xmlhttprequest
 /vast/ad-rotator/*
-/ybn3j9e?$third-party,xmlhttprequest
 ?utm_source=veoveo$popup
 ||antonshipanov.org^$third-party
 ||balamutka.link^$third-party
@@ -24805,6 +24805,7 @@ love.mail.ru##.link-ad
 ! Финансы
 finance.mail.ru##[data-logger="ArticleContent_product"]
 ! VK Play
+vkplay.ru###eva-subnav-alabuga
 vkplay.ru##.aside__banner
 vkplay.ru##div[class*="ArtBannerSkeleton"]
 !

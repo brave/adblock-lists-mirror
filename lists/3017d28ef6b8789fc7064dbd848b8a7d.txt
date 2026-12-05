@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612050543
+! Version: 202612050611
 ! Title: EasyPrivacy
-! Last modified: 05 Dec 2026 05:43 UTC
+! Last modified: 05 Dec 2026 06:11 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 8db6f5f10f245477d7e38851f8f0b07953c33297
+! Commit: 4c588758a205da97d1205ed2c8dbae7b33f5bf4e
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -109,6 +109,7 @@
 /?compression=*&ip=
 /?dm=*&blogid=$script
 /?essb_counter_
+/?id=GTM-
 /?l=gtmDataLayer
 /?livehit=
 /?log=experiment&
@@ -980,6 +981,7 @@
 /ezoicanalytics.js
 /ezytrack.js
 /f.gif?
+/facebook-capi/event
 /facebook-pixel-worker.js
 /facebook-pixel.js
 /facebook/pixel.js
@@ -1195,6 +1197,7 @@
 /GoogleAnalyticsPlus/distilled.FirstTouch.js
 /googleAnalyticsTracking.js
 /googleEventTracking.js
+/googlesitekit-events-
 /googletag.js
 /googletagmanageranalytics.js
 /googletrack.js
@@ -1346,6 +1349,7 @@
 /intake/v2/rum.js
 /interaction/beacon
 /intercept/intercept.js
+/iokarsten/event
 /IOL.Analytics.Tracking.min.js
 /IPbeacon.min.js
 /ipdvdc.min.js
@@ -1870,6 +1874,7 @@
 /pix.gif?
 /pixall.min.js
 /pixel-caffeine/build/frontend.js
+/pixel-events.js
 /pixel-manager.js?
 /pixel-tracker.js
 /pixel-tracking.
@@ -2858,6 +2863,7 @@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
 /web-vitals-analytics.js
+/web-vitals-ga4.js
 /web-vitals-with-attribution.js
 /web-vitals.iife.js
 /web/push?

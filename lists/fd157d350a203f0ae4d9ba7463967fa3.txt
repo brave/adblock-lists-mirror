@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: VFseFLuRUY5bKsx8cjPAiA
-! Version: 202612051232
+! Checksum: cyK8VEm1x44ThbLKeQf+6g
+! Version: 202612051302
 ! Title: RU, UA, UZ, KZ
-! Last modified: 05 Dec 2026 12:32 UTC
+! Last modified: 05 Dec 2026 13:02 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -14811,6 +14811,7 @@ iz.ru#?#.get_news_link__bottom__item:-abp-has(> a[href*="yandex."])
 iz.ru##.get_yandex_subscription_links
 myfootball.pw,myfootball.ws##.gg-tra-ranking
 dota2.ru##.ggbetgift
+byxatab.org##.ggkod-side-topup
 brotorrent.net##.giBlock
 dltv.org##.gift
 bobsoccer.ru##.gift-banner
@@ -17048,8 +17049,6 @@ prgazeta.ru##.vk-group
 gdz-putina.fun##.vk_show
 ~id.vk.ru,vk.com,vk.ru,vkvideo.ru##.vkuiBanner__host
 vkvideo.ru##.vkuiBanner__host + div[style^="--vkit_internal--spacing_gap_size:"]
-vk.com,vk.ru#?#.vkuiInternalGroup--mode-card > [role="feed"] > article:-abp-has(> [data-post-id] [data-testid="post-header"] > div:nth-child(2) > div + div > div span[data-role])
-vk.com,vk.ru#?#.vkuiInternalGroup--mode-card > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 yapx.ru##.vlDxyyFUTdjDdXmIBPxWDa
 spletnik.ru##.vms_article_parent a[href*="utm_"]
 megaresheba.ru##.vopros-block
@@ -19201,6 +19200,8 @@ point.md#?#div[class]:-abp-has(> a[href*="://sales.simpals.com/"][href*="banner"
 spafilms.me#?#div[class]:-abp-has(> a[title] > div[class])
 drive2.ru#?#div[class]:-abp-has(> div > .drom-logo)
 searchengines.guru#?#div[class]:-abp-has(> div[id][align="center"])
+vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
+vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
 ytvideo.ru##div[class][data-aid]
 mk.ru,prnt.sc##div[class][style*="important"]
 rlocman.ru##div[class][style="background-color:#fcfcee;padding:10px"]
@@ -20434,6 +20435,7 @@ agro-business.com.ua##section[id^="sp-subcribe-footer"]:not(#sp-subcribe-footer)
 sex-studentki.*##.description > button[style*="color:red;"]
 shiki.one,shikimori.one,shikimori.*##div[class^="spns"]
 shiki.one,shikimori.one,shikimori.*#?#.f-user:-abp-has(> div[class^="spns"])
+sosalkino.guru,sosalkino.*##.jvpn-banner
 sosalkino.guru,sosalkino.*##.spot.after_player
 point.md##span > a[href*="/novosti/business/"]
 bhf.io##span > a[href][target="_blank"][rel="nofollow"]

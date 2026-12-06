@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: BMuZmoBE0Xu+T4KfHNm37A
-! Version: 202612061732
+! Checksum: +4D66UyJOLKMAAlH6FQkVg
+! Version: 202612061812
 ! Title: RU, UA, UZ, KZ
-! Last modified: 06 Dec 2026 17:32 UTC
+! Last modified: 06 Dec 2026 18:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1627,6 +1627,7 @@ by,~mail.ru,ru,ua##.banner_box
 ##a[onclick*="offergate-amigo"]
 ~reklamka.ru.net##a[onclick*="reklamka.ru.net"]
 ##a[onclick*="trtkp.ru"]
+xyz##body > #ads #adsbox
 net,org##body.branded:not([id]):not([style]) > .ad-branding
 me##body[onfocus*="reloadliveblock"] > #bugoverlay ~ table table[bgcolor="#dbdbdb"] td[bgcolor="#fafafa"]
 me##body[onfocus*="reloadliveblock"] > #bugoverlay ~ table tr > td[height^="9"][bgcolor]
@@ -1888,6 +1889,7 @@ www.kinopoisk.ru##body[class*="body"] {overflow:auto;}
 .viptizer.
 .wasm|$third-party,xmlhttprequest,domain=amt-games.com|~dj19uo012yu4h.cloudfront.net|~lite.boxshot.com|~rbwtech.net
 .xml?v=*&external_subid=$xmlhttprequest
+.xyz/js/pop.js$third-party,script
 /*.*pix.xyz^$script
 /*?pubId=*=branding$third-party,script
 /*PRVD_partnerChat.js

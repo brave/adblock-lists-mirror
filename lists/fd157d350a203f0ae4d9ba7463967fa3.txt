@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: L2So9UI5DOSgpyJ0HWPPyw
-! Version: 202612071012
+! Checksum: BvT+Aoq/nS07I26gmcEV2Q
+! Version: 202612071042
 ! Title: RU, UA, UZ, KZ
-! Last modified: 07 Dec 2026 10:12 UTC
+! Last modified: 07 Dec 2026 10:42 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -4307,6 +4307,7 @@ _tizers.
 ||adlabsnetworks.com^$third-party
 ||adlabsretail.ru^$third-party
 ||adlmerge.com^$third-party
+||adlook.online^$third-party
 ||adlook.tech^$third-party
 ||adlook.tv^$third-party
 ||adluxe.ru^$third-party
@@ -8472,7 +8473,6 @@ _tizers.
 ||ochanki.ru^$third-party
 ||ochze.com^$third-party
 ||octclck.xyz^$third-party
-||octo25.me^$third-party
 ||octobird.com^$third-party
 ||octoclick.net^$third-party
 ||octomarket.com^
@@ -13641,6 +13641,7 @@ siliconrus.com##.b-instaforex
 1tv.od.ua##.b-layout__right::before
 soccer.ru##.b-links > a[href^="/bookmakers/"] ~ a
 penzavzglyad.ru##.b-main__important
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.b-main__new > div > a[href^="/oxita/"]
 rep.ru##.b-main__split.hidden-print
 cy-pr.com##.b-main_body-i > noindex
 tut.by##.b-mainbanner
@@ -15181,6 +15182,7 @@ old.kurs.com.ru##.kursInformer #head-content
 old.kurs.com.ru##.kursInformer #ref
 xn--80ady2a0c.xn--p1ai##.l-a-fly
 hwp.ru##.l-article-wrapper > center > a[target="_blank"] > img[border="0"]
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.l-content > div > a[target="_blank"] > img
 www.tut.by##.l-main > .b-top + .b-top
 kazanutlary.ru##.l-mainAdArea
 cy-pr.com##.l-navigation-i > noindex
@@ -24258,12 +24260,12 @@ livetvstream.pro,me,online##body[bgcolor] > div[id^="iframe-container"]
 $popup,domain=rstprgapipt.com|temp2cdn.link|temptcdn.com
 .link/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
 .org/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
-/6kqkl?$third-party,xmlhttprequest
 /ad-rotator/ad-list.json
 /ad-rotator/vast.xml
 /api-integration/*?unique=$third-party,xmlhttprequest
 /api-integration/ad-rotator/*$third-party,xmlhttprequest
 /api-integration/assets/*.txt?*=$third-party,xmlhttprequest
+/ss3v4kivl3uk?$third-party,xmlhttprequest
 /vast/ad-rotator/*
 ?utm_source=veoveo$popup
 ||antonshipanov.org^$third-party

@@ -1,6 +1,6 @@
 ! Title: filterslists-KO classic (uBO)
 ! Description: uBlock Origin용 filterslists-KO 클래식 필터 리스트입니다. 한국어권 웹 페이지 및 앱에 있는 광고와 거부되지 않은 안티 애드블록을 차단합니다.
-! Version: 2026.20795.2
+! Version: 2026.20795.1
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/FilteringDev/filterslists-KO
 ! Licence: https://github.com/FilteringDev/filterslists-KO/blob/master/LICENSE
@@ -1635,10 +1635,6 @@ ipokergosu.com/banner/$domain=pokergosu.com
 !
 ! DOMAIN-REFRESHER: START
 !
-! aglint-disable-next-line no-invalid-modifiers
-||newxtoon*.com/build/assets/home-ad-popups$domain=/newxtoon[0-9]+\.com/
-! aglint-disable-next-line no-invalid-modifiers
-||quicksharefiles.*/ads/$domain=/newxtoon[0-9]+\.com/
 ||kotbc2.com/storage/banners/$image
 ! aglint-disable-next-line no-invalid-modifiers
 /^https:\/\/diksds\.speedwebgo\.com\/[0-9]+\/[0-9]+\/[0-9]+\/[0-9]+\.gif/$domain=/blacktoon[0-9]+\.com/
@@ -3864,7 +3860,6 @@ m.fmkorea.com##+js(json-edit, '$..[?@.c=/YWRlci5uYXZlci5j|ZXIubmF2ZXIuY29t|ZGVyL
 ! chzzk.naver.com
 chzzk.naver.com##+js(trusted-set-local-storage-item, homeSkinCollapsedUntil, 9999999999999)
 !
-map.naver.com##+js(json-edit-fetch-response, v2:$.items[?@.campaign];$.items[?@.isAd==true], propsToMatch, /api\/v[0-9]+\/overlayItem/)
 imbc.com##+js(json-prune-xhr-response, AdInfo, AdInfo.adtype, propsToMatch, url:/Player\/PlayerUtil|Player\/MbicPlayerUtil/)
 stdpay.inicis.com##+js(prevent-window-open, ds-cdn.inicis.com/ad/)
 chuchu.gg##+js(set-cookie, daily_ad_closed, true)

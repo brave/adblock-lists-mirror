@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 6lA2Q7lsyvdAfa+IIXporw
-! Version: 202612091912
+! Checksum: Z6uuR4GtsXW/5ZDeT70k1Q
+! Version: 202612091942
 ! Title: RU, UA, UZ, KZ
-! Last modified: 09 Dec 2026 19:12 UTC
+! Last modified: 09 Dec 2026 19:42 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -17537,6 +17537,7 @@ ringside24.com##[data-gpt-index]:empty
 respawn.media##[data-gtag-analytics="click:ya-market-post-link"]
 vc.ru##[data-gtm*="ponsor"]
 banki.ru##[data-gtm-view*="view_calc_widget_content"]
+techora.ru##[data-house-slot]
 tulapressa.ru##[data-href*="://zen.yandex.ru/"]
 progrib.ru##[data-href*="adbl"]
 softonic.ru##[data-href*="offer_id="]
@@ -19252,7 +19253,7 @@ igromania.ru##div[class^="TopPageBanner_wrap_"]
 vk.com,vk.ru##div[class^="YandexBrowserBanner"]
 yarnovosti.com##div[class^="_5"]
 day.kyiv.ua##div[class^="_ads-"]
-games.pikabu.ru,t-j.ru##div[class^="_banner_"]
+games.pikabu.ru,promokod.pikabu.ru,t-j.ru##div[class^="_banner_"]
 mydash.ru##div[class^="_boticaArea_"]
 tv.starhit.ru##div[class^="_partnerSlot_"]
 t-j.ru##div[class^="_promoGallery_"]
@@ -23580,6 +23581,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||tdaily.ru/api/ad|$xmlhttprequest
 ||te4h.ru/wp-content/uploads/elbnpo.
 ||tea-online.ru/wp-content/plugins/slider-by-supsystic/
+||techora.ru/api/display/offer?
 ||teksta.org/*.php|
 ||teksta.org/images/adv
 ||telegraf.in.ua/*/images/market_
@@ -26369,6 +26371,7 @@ inforeactor.ru##.yandex-widget
 2gis.ru,2gis.*###vpn-popup
 2gis.ru,2gis.*##._1nnq5pzj
 24tv.ua##[app-age-gate-card]
+techora.ru##[aria-label="Установить приложение"]
 tass.ru##[class*="Layout_bottom_fixed_"]
 videobel.by##[class*="player-skin-holder-uicomponent__Holder-sc-"]::before
 tass.ru##[data-no-mourning="true"][class^="DesktopLayout_above"]

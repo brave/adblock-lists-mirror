@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612102211
+! Version: 202612102238
 ! Title: EasyPrivacy
-! Last modified: 10 Dec 2026 22:11 UTC
+! Last modified: 10 Dec 2026 22:38 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 3ec11c9281da13670a17d392b0e940266fd90cd6
+! Commit: f7dc5ddeedb9db2bc72a07567ce79307d571c78c
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -18623,6 +18623,11 @@ cbssports.com,gbatemp.net,news.com.au,pcworld.com,usatoday.com##+js(set, admiral
 usatoday.com##+js(set, gnt.x.adm, '')
 foxnews.com##+js(set-constant, admrlWpJsonP, emptyObj)
 foxbusiness.com,foxnews.com##+js(set-cookie-reload, admbenefits, 1)
+! adg/ios
+foxbusiness.com,foxnews.com##+js(prevent-innerHTML, *, /-logo\.svg/i)
+foxbusiness.com,foxnews.com##+js(ra, class, div[style*=visibility], stay)
+foxbusiness.com,foxnews.com##+js(ra, style, body[style*=overflow], stay)
+foxbusiness.com,foxnews.com##+js(ra, style, html[style*=overflow], stay)
 ||operationsports.com/wp-json/navy/v1/tag?pid=
 ! noopjson
 ||askdriver.com^$redirect=noopjs,script

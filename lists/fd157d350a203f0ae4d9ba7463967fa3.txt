@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: WYVKIHkjKCLJpMf8Ohf4Dw
-! Version: 202612130912
+! Checksum: KaBFgK1pyvrg19qVk5hksA
+! Version: 202612130941
 ! Title: RU, UA, UZ, KZ
-! Last modified: 13 Dec 2026 09:12 UTC
+! Last modified: 13 Dec 2026 09:41 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -12037,7 +12037,7 @@ psytests.org,psytests.org.ru###beyond
 delo.ua###bg-brander-promo
 topgame.su###bg_img
 litportal.ru###biblio_book__read > h2
-sdamgia.ru###bigBanner
+russianfood.com,sdamgia.ru###bigBanner
 sportandbets.com###bk-rating-aside
 ndscalc.ru###bkbanner
 cyberinfo.ru###bl_05
@@ -20203,6 +20203,7 @@ slavutich.cn.ua##img[src*="/image/banners/"]
 browserss.ru##img[src*="/images/Banner_"]
 telesputnik.ru##img[src*="/images/ads/"]
 3ddd.ru,itc.ua,mc.today,newsua.ru,profidom.com.ua,smolnarod.ru,ternopoliany.te.ua,thepage.ua,tv-gubernia.ru,ua.news,vmeste.tv,voip.ru,yablor.ru##img[src*="/images/banner"]
+russianfood.com##img[src*="/images/blg."]
 iviche.com##img[src*="/images/commertials/"]
 manutd.ru##img[src*="/images/pari/"]
 upl.ua##img[src*="/images/puma_"]
@@ -23248,7 +23249,9 @@ igdz1.ru^$script,domain=igdz.ru
 ||rusradio.ru/static/heart-widget.js
 ||russian.fi/include/banners.php
 ||russiandc.com/ebs_show.php?
-||russianfood.com/js/informb_
+||russianfood.com/*/ad_banner_
+||russianfood.com/images/blg.
+||russianfood.com/rt/rt_all.js
 ||russiatoday.ru/nbc/
 ||russiatoday.ru/static/views/wMainBannerTop.
 ||russpornotube.com/ext/

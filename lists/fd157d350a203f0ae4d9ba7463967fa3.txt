@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: d3r8fr/4jItbkqXpgyCcYg
-! Version: 202612142137
+! Checksum: Yal1hOBPH8nogf/OgqQmAA
+! Version: 202612142212
 ! Title: RU, UA, UZ, KZ
-! Last modified: 14 Dec 2026 21:37 UTC
+! Last modified: 14 Dec 2026 22:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -24620,6 +24620,13 @@ livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumo
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class*=" false"]
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[class*="--hideable"]
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##html.html-mobile div[data-banner-place-id]
+! новая версия livejournal.com, временные правила
+livejournal.com##.rb-post__after-banner
+livejournal.com##.rb-post__aside-banner
+livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_billboard"]
+livejournal.com##div[data-ad-anchor]
+livejournal.com##div[style^="--ad-groove"]
 !
 ! Mail.ru
 ! Общие

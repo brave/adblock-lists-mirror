@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: JU2oGQxRTo0D0fbdLaDMVw
-! Version: 202612141732
+! Checksum: hGNtUJdsd8JfKQmMzvKxGQ
+! Version: 202612141812
 ! Title: RU, UA, UZ, KZ
-! Last modified: 14 Dec 2026 17:32 UTC
+! Last modified: 14 Dec 2026 18:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -25775,7 +25775,7 @@ www.ukr.net##[data-report-ad-id]
 @@://yandex.ru/|$generichide
 @@||yandex.ru/ads/system/adsdk.js|$script,domain=yandex.ru
 ya.ru##.i-mini-bem[class*="banner"]
-ya.ru##[style*="feed"][style*="min-height:"]
+ya.ru##.rythm-feed-ssr
 ya.ru##body > div[data-hydration-id] > [href^="https://yabs.yandex.ru/count/"] + div
 ya.ru##body > div[data-hydration-id] > div > [src^="https://yabs.yandex.ru/count/"] + div
 ya.ru##html[class*="secliton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div

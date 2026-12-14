@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: nQaOXS+HtTnAsdNa56t/sg
-! Version: 202612141642
+! Checksum: Nbg6tMIsdY55G56RkA6yDA
+! Version: 202612141712
 ! Title: RU, UA, UZ, KZ
-! Last modified: 14 Dec 2026 16:42 UTC
+! Last modified: 14 Dec 2026 17:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2163,7 +2163,7 @@ www.kinopoisk.ru##body[class*="body"] {overflow:auto;}
 /play/?ref=*/play/*$third-party,subdocument
 /player/ads.php?cp.host=$xmlhttprequest
 /plugins/adhelper/*
-/plugins/kinobalancer/assets/front/vdeos/otvetai$media,~third-party
+/plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
 /plz.somechange.js?
 /popin.js$domain=~lacoste.com
 /popin4.js

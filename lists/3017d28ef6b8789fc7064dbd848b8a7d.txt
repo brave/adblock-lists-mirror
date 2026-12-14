@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612132330
+! Version: 202612140039
 ! Title: EasyPrivacy
-! Last modified: 13 Dec 2026 23:30 UTC
+! Last modified: 14 Dec 2026 00:39 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 63871d81d629db9af1626823bc61c08405c76f93
+! Commit: 792631d96f1a9e3d8a0ef7157689d488dcea459e
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -488,6 +488,7 @@
 /b/stats?
 /ba_tracking.js
 /baiduStatistics.js
+/baker?dtstmp=
 /banalytics.js
 /base/es5/bundle.js
 /base/es6/bundle.js
@@ -13433,6 +13434,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stats.datahjaelp.net^
 ||stats.edicy.com^
 ||stats.esecured.net^
+||stats.ext.v35.us^
 ||stats.externulls.com^
 ||stats.externulls.com^$domain=beeg.com
 ||stats.flixhq.live^

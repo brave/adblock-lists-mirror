@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: Yal1hOBPH8nogf/OgqQmAA
-! Version: 202612142212
+! Checksum: SwS03GVYlDP/xMX+OsYytA
+! Version: 202612142232
 ! Title: RU, UA, UZ, KZ
-! Last modified: 14 Dec 2026 22:12 UTC
+! Last modified: 14 Dec 2026 22:32 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -14055,7 +14055,7 @@ facenews.ua##.bnblock
 1istochnik.ru##.bnbox
 newdaynews.ru#?#.bnd-cnt:-abp-has(> [class] > b:-abp-contains(Новости партнеров))
 spbit.ru##.bnnr
-apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru##.bnr
+apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
 splkirov.ru##.bnr-2horizontal
 newauto.kz##.bnr-tall
 punkt-a.info##.bnr-top
@@ -16993,6 +16993,7 @@ vitaportal.ru##.vHeight300
 batsa.me,express-novosti.ru##.v_adv
 val.ua##.val-external__top-banner
 val.ua##.val-sidebar
+varlamov.me##.varlamovBanner
 loveradio.ru##.vbanners
 upl.ua##.vbet-mid
 myshave.ru##.vbmenu_popup + div[align="center"]:not([id]):not([class])
@@ -24272,10 +24273,10 @@ $popup,domain=rstprgapipt.com|temp2cdn.link|temptcdn.com
 .org/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
 /ad-rotator/ad-list.json
 /ad-rotator/vast.xml
-/akod0p?$third-party,xmlhttprequest
 /api-integration/*?unique=$third-party,xmlhttprequest
 /api-integration/ad-rotator/*$third-party,xmlhttprequest
 /api-integration/assets/*.txt?*=$third-party,xmlhttprequest
+/papk1bctlkst?$third-party,xmlhttprequest
 /vast/ad-rotator/*
 ?utm_source=veoveo$popup
 ||antonshipanov.org^$third-party
@@ -24624,6 +24625,7 @@ livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumo
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_ad "][class$="_ad"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]

@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Checksum: 1c8a7z0Z4G0wAW2jyIJzuw
+! Checksum: WkeXJl3DsYwxK4LEe3QM1w
 ! Title: EasyList Hebrew
-! Last modified: 14 Dec 2026 00:41 UTC
+! Last modified: 14 Dec 2026 00:46 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/EasyListHebrew
 ! Licence: https://easylist.to/pages/licence.html
@@ -806,9 +806,9 @@ geektime.co.il###area-taboola-top-content
 haaretz.co.il,themarker.com##.trc_related_container
 haaretz.co.il,themarker.com##a[href*="://paid.outbrain.com/network/redir?"][target="_blank"]
 haaretz.co.il,themarker.com##a[onmousedown*="://paid.outbrain.com/network/redir?"][target="_blank"]
-i24news.co.il###taboola-below-main-column-thumbnails
-i24news.co.il###taboola-below-main-column-thumbnails-2
-i24news.co.il##div[data-taboola-unit]
+i24news.co.il,i24news.tv###taboola-below-main-column-thumbnails
+i24news.co.il,i24news.tv###taboola-below-main-column-thumbnails-2
+i24news.co.il,i24news.tv##div[data-taboola-unit]
 inn.co.il##.article-taboola
 inn.co.il##.category-taboola
 inn.co.il##.taboola
@@ -1005,12 +1005,12 @@ hwzone.co.il##.div-hwad-970x250
 hwzone.co.il##[id^="div-hwad-300x"]
 hwzone.co.il##[src^="https://hwzone.co.il/wp-content/themes/foxiz-child/300x250.html?a="]
 hwzone.co.il##div.forum-banner
-i24news.co.il##.w-full.i24-truvid
-i24news.co.il##div[data-ad-band]
-i24news.co.il##div[data-ad-frame]
-i24news.co.il##div[data-ad-reserve]
-i24news.co.il##div[data-ad-unit]
-i24news.co.il##div[data-partner-ad]
+i24news.co.il,i24news.tv##.w-full.i24-truvid
+i24news.co.il,i24news.tv##div[data-ad-band]
+i24news.co.il,i24news.tv##div[data-ad-frame]
+i24news.co.il,i24news.tv##div[data-ad-reserve]
+i24news.co.il,i24news.tv##div[data-ad-unit]
+i24news.co.il,i24news.tv##div[data-partner-ad]
 icar.co.il##.left_padding.right_info_lincks
 icar.co.il##.left_padding.topbanner2
 il.pcmag.com##.zad
@@ -1442,6 +1442,7 @@ www.mako.co.il##[href^="https://www.holidayfinder.co.il/"][href*="?utm_source=ma
 www.mako.co.il##[src$="/HolidayFinder_70X35_3.png"]
 www.mako.co.il##[src$="/medioBusiness_Mako3.0_Logo_70X35.png"]
 www.mako.co.il##[style="background-image:url('https://img.mako.co.il/2022/07/10/skinholidayfinder.png')"]
+www.mako.co.il##a[target="_self"][class="v025Desktop_root__rBpS0"][href="https://story.mako.co.il/lIBFDlZTf/"]
 www.rlive.co.il##.block.mt-2.max-h-\[250px\].h-\[250px\].is-container
 www.rlive.co.il##.lg\:block.flex-shrink-0.w-\[350px\].h-\[280px\].hidden.column
 www.rlive.co.il##.md\:block.flex-shrink-0.max-w-\[336px\].w-\[336px\].h-\[280px\].hidden

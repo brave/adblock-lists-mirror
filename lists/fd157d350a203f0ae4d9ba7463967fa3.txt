@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: Tw6KzqHBrXDf1liqzVCiSA
-! Version: 202612160932
+! Checksum: op6eKeztIodnKQWOT1Pa4g
+! Version: 202612161003
 ! Title: RU, UA, UZ, KZ
-! Last modified: 16 Dec 2026 09:32 UTC
+! Last modified: 16 Dec 2026 10:03 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -26423,6 +26423,7 @@ domfailov.ru##body > #pop-up-window
 secretmag.ru##body > #subscribe-popup
 vika-plus.ru##body > #usac
 pravda-nn.ru##body > .active
+amd.online##body > .amd-cards-modal-overlay
 velosipedinfo.ru##body > .b-modal
 mynizhyn.com,pechera.info##body > .overlay[style="display: block;"]
 bs-life.ru##body > .ui-widget.ui-dialog
@@ -26504,6 +26505,7 @@ surl.*#?#.text-center:-abp-has(> form > .disabled) > p ~ *
 ||5skyrim.com/js/showcur.js
 ||900igr.net/bm/sc.js
 ||all-for-kompa.ru/All-For-Kompa/all-for-kompa-guest.js
+||amd.online/templates/*/js/omega-banner.js
 ||amd.online/templates/*/popup/
 ||api.traq.li^$domain=champion.com.ua|epravda.com.ua|eurointegration.com.ua|pravda.com.ua
 ||apihost.ru/images/584676.gif

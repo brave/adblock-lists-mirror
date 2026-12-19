@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: ugKEozoDC2Xoug0aoIMa8w
-! Version: 202612190741
+! Checksum: MfCsAOljMXtN60o+3vUaZQ
+! Version: 202612190812
 ! Title: RU, UA, UZ, KZ
-! Last modified: 19 Dec 2026 07:41 UTC
+! Last modified: 19 Dec 2026 08:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -24128,8 +24128,6 @@ $csp=script-src-attr 'none',domain=eurointegration.com.ua|sportanalytic.com|note
 @@||statika.mpsuadv.ru/scripts/*.js|$script,domain=trychatgpt.ru
 @@||stravers.live^$third-party,subdocument
 @@||stravers.live^$~third-party
-@@||thealloha.club^$third-party,subdocument
-@@||thealloha.club^$~third-party
 https://*adtech_uid=$~third-party,xmlhttprequest,domain=livejournal.com|olegmakarenko.ru|periskop.su|shakko.ru|shiro-kino.ru|vadimrazumov.ru
 ||captcha-api.yandex.ru^$domain=drive2.ru
 ||eg.ru^$csp=script-src 'self' 'unsafe-eval' https:

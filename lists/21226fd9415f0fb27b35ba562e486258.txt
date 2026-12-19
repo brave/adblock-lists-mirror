@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Checksum: 9AWYI9jrrT2SaAlQJ4DfZQ
+! Checksum: mIucvxRVXPJO+1+hCo5BaQ
 ! Title: Easylist Cookie List
-! Last modified: 2026-12-19 10:35 UTC
+! Last modified: 2026-12-19 11:35 UTC
 ! Expires: 9 days (update frequency)
 ! License: http://creativecommons.org/licenses/by/3.0/
 ! Please report any unblocked content or problems by email or in our forums
@@ -23125,7 +23125,7 @@ todoist.com##+js(set-local-storage-item, cookie-consent, '"denied"')
 gptgirlfriend.online##+js(set-local-storage-item, cookie-consent, 1)
 cua.ai##+js(set-local-storage-item, cookie-consent, accepted)
 addonup.com##+js(set-local-storage-item, cookie-consent, declined)
-emergetools.com##+js(set-local-storage-item, cookie-consent, false)
+emergetools.com,quantumcanary.org##+js(set-local-storage-item, cookie-consent, false)
 chessarena.gg##+js(set-local-storage-item, cookie-consent, necessary)
 intunedhq.com,openhardware.directory##+js(set-local-storage-item, cookie-consent, rejected)
 atlas.workland.com,jmonline.com.br,virginexperiencedays.co.uk##+js(set-local-storage-item, cookie-consent, true)

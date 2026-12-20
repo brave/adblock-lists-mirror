@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: ZhAozJptJXwrjIQVwxdL5A
-! Version: 202612200902
+! Checksum: u1UE6dBiO1DXftEJMZJIag
+! Version: 202612200941
 ! Title: RU, UA, UZ, KZ
-! Last modified: 20 Dec 2026 09:02 UTC
+! Last modified: 20 Dec 2026 09:41 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -8263,6 +8263,7 @@ _tizers.
 ||nest.net.ru^$third-party
 ||nest.ru.net^$third-party
 ||nest.spb.su^$third-party
+||net-teaser.com^$third-party
 ||netcrys.com^$third-party
 ||netmark.online^$third-party
 ||netrotator.net^
@@ -24647,7 +24648,7 @@ mail.ru##.ph-project-promo-container
 ~e.mail.ru,mail.ru,sportmail.ru##.viewbox__holder .viewbox__side
 ~e.mail.ru,mail.ru,sportmail.ru##.viewbox__holder .viewbox__side-loader ~ *
 ~e.mail.ru,mail.ru##[data-logger-parent="sidebarDoubleRight"]
-~e.mail.ru,~kino.mail.ru,mail.ru,sportmail.ru,~tv.mail.ru#?#[data-qa="WrapperContent"] div:-abp-has(> [data-rb-slot])
+~e.mail.ru,~kino.mail.ru,mail.ru,sportmail.ru#?#[data-qa="WrapperContent"] div:-abp-has(> [data-rb-slot])
 ~e.mail.ru,mail.ru,sportmail.ru##[data-rb-slot]
 ~e.mail.ru,mail.ru,sportmail.ru##[data-view^="Slot"][data-adq-id]
 ~e.mail.ru,mail.ru,sportmail.ru##a[class^="rb-"][href^="https://r.mail.ru/"][target="_blank"]
@@ -25691,6 +25692,7 @@ tribuna.com##div[class^="_ideal-media_"]
 tribuna.com#?#div[class^="_structured-body_"] > div:-abp-has([id*="Postscripts_News"])
 tribuna.com##div[class^="_tournaments-header__hero_"]
 cyber.sports.ru##div[class^="desktop-teaser_"] a[href*="://sirena.world/"]
+sports.ru##div[class^="navigation"][class*="banner"]
 tribuna.com##div[data-anchor^="_"][class^="_"]
 sports.ru##div[data-control-noinit="Common.BetsTabs"]
 sports.ru##div[data-control="Common.AutoInit"]

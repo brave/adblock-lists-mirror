@@ -1,6 +1,6 @@
 ! Title: filterslists-KO classic (uBO)
 ! Description: uBlock Origin용 filterslists-KO 클래식 필터 리스트입니다. 한국어권 웹 페이지 및 앱에 있는 광고와 거부되지 않은 안티 애드블록을 차단합니다.
-! Version: 2026.20808.1
+! Version: 2026.20805.2
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/FilteringDev/filterslists-KO
 ! Licence: https://github.com/FilteringDev/filterslists-KO/blob/master/LICENSE
@@ -2465,15 +2465,18 @@ sejonghub.com##div[id^="carousel_"].carousel.carousel-fade
 ssodam.com##div[class^="col-lg-offset-"] > div[style*="height:"].hidden-xs
 darakwon.co.kr##.main6.bottomto50
 stoo.com###content > div[style^="padding:"].module_box
+m.stoo.com###wrap > div[style*="height:"]
 nunting.kr###app > aside[style*="margin-top:"].v-navigation-drawer--right
 m.etoday.co.kr##.containerWrap > .boxContWrap ~ section > div[style*="margin:"][style*="text-align:"]
 time.navyism.com###navyismMainContainer > div[style^="width:"]
 op.skill.or.kr##a[href^="https://link.coupang.com/"]
+brainbox.co.kr##section[class$="_banner"]
 app.dcinside.com,m.dcinside.com##.brick-wid > .grid:has(> *[id*="_title"] ~ *[style] .power-tittxt)
 tftps.gg###content-container > div[class*=" "]:has(> .vm-placement)
 tftps.gg###top-area + div[class*=" "] > div[class*=" "]:not([id]):has(> .vm-placement)
 tftps.gg###top-area div[class*=" "]:has(> .vm-placement)
 tftps.gg###summoner-history-header ~ div[class*=" "][class^="sc-"]:not([id]):not([style])
+fow.kr##div[style^="display:"] > .fvideo:has(> .vm-placement)
 talk-cargo.com##.basic-body-main > .margin-bottom-5:has(a[target="_blank"][tabindex])
 issuelink.co.kr##table.table-stripped tr:is(:has(.ad), :has(.adsbygoogle))
 www.instiz.net##body > div[style]:has(> div[class^="powerlink_"])
@@ -2560,6 +2563,7 @@ bizhankook.com##footer ~ div[style^="position:"]
 m.ohmynews.com##iframe[src^="https://ojsfile.ohmynews.com/AD_FILE/"]
 extrememanual.net##.post_content > div[data-dest="placeholder"][style^="min-height:"]
 dtoday.co.kr##body > div[style*="position: fixed;"][style*="z-index:99999"][style*="bottom:"]
+quiz.avatye.com###__next > div:not([class]):not([id]) > div[style^="position:"]
 munhwa.com##.footer_promotion
 busan.com##.left_area > a[href^="https://smartstore.naver.com/"] + .h20
 busan.com##.left_area > a[href^="https://smartstore.naver.com/"] + .h20 + .line
@@ -3361,6 +3365,7 @@ m.coupang.com##.plp-default__item.search-product__cmg-badge
 m.coupang.com##div[data-page-type="brandSDP"][id$="carousel-products"]
 slist.kr##.ad-template
 mediafine.co.kr,popsci.co.kr,sports-g.com,goodmorningcc.com,daily.hankooki.com,slist.kr###wingBanner
+fow.kr##.neo_top_center
 ggoorr.net###content > div.bd > div.bd_lst_wrp > center
 ggoorr.net##.content > div.bd > div.clear > div > center
 ggoorr.net##.side > .widget_div > .content > center
@@ -3467,6 +3472,8 @@ tvroom5.org##div.banner_l
 tvroom5.org##.pop-up.iziModal
 tvroom5.org##.iziModal-overlay
 tv25.co##.code-block
+xn--vv4b11c.com##.mp4-banner-view
+xn--vv4b11c.com###xcontent-goodsite
 anilife.*##.MainBnnWrap
 anilife.*##div[data-page] > div[class]:has(a[target="_blank"])
 tvzone.*##.main_banner
@@ -3772,6 +3779,7 @@ m.ruliweb.com#?#.TimelineHeaderMargin ~ div .infinite-scroll-component > div:has
 www.naver.com#?#ul[class^="ContentHeaderView-"][role="tablist"] > li:has(> a:has-text(쇼핑투데이))
 m.bunjang.co.kr#?#div[class^="sc-"] > div[class*=" "]:has(> a[href^="/products/"]):has-text(AD)
 m.bunjang.co.kr#?#div[class^="sc-"] > div[class*=" "]:has(> a[href^="https://"]):has-text(광고)
+search.tmon.co.kr#?#.deallist_wrap li[data-d].item:has(span[role="presentation"] > button:has-text(AD))
 namu.wiki#?#aside > div[class*=" "]:has(> img[class] ~ div[class]:has-text(광고))
 m.pay.naver.com#?##content > .recommend_section:has(> div[style^="padding:"] > #m_pay_deliverytracking):has-text(/^[ \n]+$/)
 pedia.watcha.com#?#section[class^="css-"] section[class^="css-"] > [class^="css-"]:is(:has(section > a[target="_blank"]), :has(> div[class^="media-area "])):has-text( · AD):not(:has(section ~ section))
@@ -3930,7 +3938,7 @@ zzzz.lol##+js(nosiif, animationEffects[settings.animation.effect])
 ! DOMAIN-REFRESHER: END
 
 ! ##+js(acis, document.addEventListener, /adscale_slot_id/)
-asdn.kr,healthfeed.co.kr,bikesell.co.kr,remiz.co.kr,enjoytaiwan.co.kr,poketory.com,withukor.com,tistory.com,love.asdn.kr,seo-marketing.co.kr##+js(acis, document.addEventListener, /adscale_slot_id/)
+asdn.kr,healthfeed.co.kr,bikesell.co.kr,remiz.co.kr,enjoytaiwan.co.kr,poketory.com,withukor.com,tistory.com,love.asdn.kr,untitle.org,seo-marketing.co.kr##+js(acis, document.addEventListener, /adscale_slot_id/)
 ! ##+js(nostif, /\.displayMessage\(/)
 zuzunza.com,iphonedev.co.kr,tistory.com##+js(nostif, /\.displayMessage\(/)
 ! BlockAdBlock
@@ -4174,6 +4182,9 @@ ggulzam.zal.kr#$#.inside-content-background-gradient { display: none !important;
 ggulzam.zal.kr#$##inner-content-body.hided { max-height: fit-content !important; }
 economist.co.kr#$##content-container { padding-top: 10px !important; }
 tftps.gg#$##top-area > div[class*=" "] > div[class*=" "]:has( div:not([class]) ~ button) { width: 100% !important; }
+fow.kr#$#div[style^="display:"] > div[style^="flex-basis"]:has(~ .fvideo) { width: 100% !important; }
+fow.kr#$#div[style^="display:"] > div[style^="flex-basis"]:has(~ .fvideo) .news_top { width: revert-layer !important; }
+fow.kr#$#div[style^="display:"] > div[style^="flex-basis"]:has(~ .fvideo) .news_box { width: revert-layer !important; }
 tvroom5.org##ul.menu:has(> li > a[class^="banner_"])
 bbs.ruliweb.com#$##board_top .best_list { width: 100% !important; }
 maple.gg#$#.container-content > section[class*=" "] ~ main[class*=" "] { margin-top: 50px !important; }

@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: fVjAottQlbHo3CmGHFN8hg
-! Version: 202612210842
+! Checksum: Rjc0/QOiMa+gWcD67393CQ
+! Version: 202612210912
 ! Title: RU, UA, UZ, KZ
-! Last modified: 21 Dec 2026 08:42 UTC
+! Last modified: 21 Dec 2026 09:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -349,6 +349,7 @@ $popup,domain=176.114.0.126|176.114.0.132|37.220.36.15|assiatv.com|cdnpotok.com|
 ||n284adserv.com^$popup
 ||napravil.ru^$popup
 ||nephritish.com^$popup
+||net-teaser.com^$popup
 ||newdomnow.ru^$popup
 ||news-earth.com^$popup
 ||news24-24.ru^$popup
@@ -25823,7 +25824,10 @@ ya.ru,yandex.ru,yandex.*#?##search-result > [class]:-abp-has(> div.Organic > div
 ya.ru,yandex.ru,yandex.*#?#.content__left > #search-result > li:-abp-has(> .Organic_withPromoOffer)
 ya.ru,yandex.ru,yandex.*#?#.content__right div[class]:-abp-has(> div > script)
 ya.ru,yandex.ru,yandex.*#?#.content__right div[class][data-log-node]:-abp-has(.DirectInlineContainer)
+yandex.*###content-feed
 yandex.*##.content-feed-ssr
+yandex.*##.promo-fab
+yandex.*##div[class^="main-home-"][class$="__wrapper"]
 yandex.ru,yandex.*###banner.b-banner__content
 yandex.ru,yandex.*##.Ad > .Ad-Container ~ .Ad-Spinner
 yandex.ru,yandex.*##.AdvRsya-Slot

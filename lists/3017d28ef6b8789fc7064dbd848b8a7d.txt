@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612220710
+! Version: 202612220738
 ! Title: EasyPrivacy
-! Last modified: 22 Dec 2026 07:10 UTC
+! Last modified: 22 Dec 2026 07:38 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 38bec6178c94c5e7ba859abc6134673784ceee80
+! Commit: a742f563da496591a990cbf086b7c21b84641a44
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -1230,6 +1230,7 @@
 /gtm/gtm-
 /gtm4wp-$script
 /gtmDataLayer.js
+/gtmetrics/*
 /gtmTracking.js
 /gv-analytics/riveted.js
 /h.gif?
@@ -11342,6 +11343,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assets.apollo.io/micro/website-tracker/
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.mailerlite.com/jsonp/*/track-view
 ||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.minutemediacdn.com/mm-cwv-tracker/
 ||assets.moneymade.io/js/fp.min.js

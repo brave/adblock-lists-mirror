@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 36cH6hMNdAeijuCQi8yzDQ
-! Version: 202612231132
+! Checksum: mGIWZ21hAADjFWrkGgMKyQ
+! Version: 202612231212
 ! Title: RU, UA, UZ, KZ
-! Last modified: 23 Dec 2026 11:32 UTC
+! Last modified: 23 Dec 2026 12:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -51,6 +51,7 @@ $popup,domain=176.114.0.126|176.114.0.132|37.220.36.15|assiatv.com|cdnpotok.com|
 ||onelink.me^$popup,domain=2ip.io|2ip.ua
 ||otus.ru/*utm_$third-party,popup
 ||special.playground.info/haval$popup
+||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
 ||topofgames.com^*?path=$popup
 ||torrentum.ru^$popup
 ||trashbox.ru/r.php?$popup
@@ -12939,7 +12940,7 @@ gamegpu.com,hi.dn.ua,slavinfo.dn.ua###sp-top-banners
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([aria-label^="Вам видны"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([data-testid="feed_replaced_item_notify_modal"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
 rebill.me###space
 rebill.me###space + a[target="_blank"]
 31tv.ru###special-link
@@ -15110,6 +15111,7 @@ business.ua##.islands--recommended
 carambatv.ru##.item-adv
 vsezdorovo.com#?#.item-content:-abp-has(> .title > a[href*="//zen.yandex.ru/"])
 russkoekino.net##.item-full > .list-items ~ .subcol
+appstorrent.ru##.item-pane
 topgearrussia.ru##.item.promo
 frankmedia.ru#?#.item:-abp-has(> .news-preview .partners)
 obmenvsem.org#?#.item:-abp-has(> div > [src*="pek.png"])
@@ -15771,6 +15773,7 @@ sportnet.live##.parent
 business.ua##.parner--news
 business.ua##.parner--side-news
 fc-zenit.ru##.parnters-foot
+appstorrent.ru##.part-inner-row
 tulapressa.ru##.part_block
 detector.media##.parthners
 chehov-vid.ru,fbr.info##.partner
@@ -15840,7 +15843,6 @@ nnportal.org##.place_bottom
 galnet.fm,spletnik.ru,woman.ru##.placeholder
 house.kg,mashina.kg##.placeholder-branding
 spletnik.ru##.placeholder_billboard
-appstorrent.ru##.plain-wrap-row
 oane.ws##.plaintext > noindex
 bigpicture.ru##.plashka
 bnkirov.ru##.plate-panel
@@ -17034,7 +17036,6 @@ rbc.ua##.vidverto-wrapper
 lostpix.com##.view > div[align="center"] > a
 drupal.ru##.view-advertisement-blocks
 mypresentation.ru##.view-related-item[style^="height:"]
-appstorrent.ru##.view-strip
 kino-teatr.ru##.view_online_block
 lektsii.org##.viewinfo ~ center > .link1
 lektsii.org##.viewinfo ~ center > .link2

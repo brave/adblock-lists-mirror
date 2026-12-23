@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 1MmImuEBQ+EE6A/AZj2yJQ
-! Version: 202612231412
+! Checksum: jFll8A9JZVBQ3ymsuFa7oA
+! Version: 202612231442
 ! Title: RU, UA, UZ, KZ
-! Last modified: 23 Dec 2026 14:12 UTC
+! Last modified: 23 Dec 2026 14:42 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -24070,7 +24070,7 @@ igdz1.ru^$script,domain=igdz.ru
 ! запросы
 ! ловушка для обфускации дзена: главная, статьи, новости, погода
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/(?:[^/?0-9]*[0-9]){5}[^/?]*(?:\?.*)?$/$script
-/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob|mod)\.bundle\..*$/$script
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|main|mob|mobe|mod|mode)\.bundle\..*$/$script
 ://dzen.ru/pogoda/$script,xmlhttprequest
 ||dzen.ru/a/$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
 ||dzen.ru/articles$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
@@ -24676,6 +24676,7 @@ dzen.ru,sportsdzen.ru##[id*="_R-N-"]
 dzen.ru,sportsdzen.ru##[id*="_R-Q-"]
 dzen.ru,sportsdzen.ru##[id*="_R-T-"]
 dzen.ru,sportsdzen.ru##[id*="_R-U-"]
+dzen.ru,sportsdzen.ru##[id*="_R-V-"]
 dzen.ru##[id*="news_discrete_right"]
 sportsdzen.ru##div[class*="-sports-button-ad_"]
 dzen.ru##div[class*="DirectAdvert"]

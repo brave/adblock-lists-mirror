@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612232010
+! Version: 202612232045
 ! Title: EasyPrivacy
-! Last modified: 23 Dec 2026 20:10 UTC
+! Last modified: 23 Dec 2026 20:45 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 7beea6c96c3d95f3054cc4530d88c9fe665fffde
+! Commit: 5c516a6dc1db258121fe8f8eb8e6b913ad39b96d
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -15424,6 +15424,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.datamanager.co.kr/0/tcsdm.js
 ||cdn.onetag.co.kr/0/tcs.js
 ||cm-exchange.toast.com^
+||collect.daangn.com^
 ||dadispapi.gmarket.co.kr^
 ||dco.coupang.com^
 ||dtr-onsite-feed.datarize.ai^
@@ -57807,11 +57808,16 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ! ---------- Korean ----------
 ! 
 @@||naver.net/wcslog.js$domain=fragpunk.com|m.tv.naver.com
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||ssl.pstatic.net/sstatic/sdyn.js$script,domain=search.naver.com
 ! 
 ! ---------- Latvian ----------
 ! 
 @@||gemius.pl/gplayer.js$script,third-party
+! 
+! ---------- Croatian --------
+! 
+@@||eportal.pmf.uns.ac.rs/app/js/modules/piwik.js$script,domain=uns.ac.rs
 ! 
 ! ---------- Macedonian ----------
 ! 

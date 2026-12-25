@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612250741
+! Version: 202612250800
 ! Title: EasyList
-! Last modified: 25 Dec 2026 07:41 UTC
+! Last modified: 25 Dec 2026 08:00 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 616aef326e0bd13b71905efb9429338ed4d1c9a1
+! Commit: abd3656d371eae6de2da6441e948972d4513cc66
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -15159,6 +15159,7 @@ tapahtumat.iijokiseutu.fi,tapahtumat.kaleva.fi,tapahtumat.koillissanomat.fi,tapa
 hulu.com#@#.ad-root
 cermakfreshmarket.com,gov.uk,honor.com#@#.ad-section
 wiki.fextralife.com#@#.ad-sidebar
+wowcalc.net#@#.ad-slot
 wegotads.co.za#@#.ad-source
 gqjapan.jp#@#.ad-stickyhero
 gqjapan.jp#@#.ad-stickyhero--standard
@@ -18240,6 +18241,7 @@ browsershots.org#@#.advert_area
 ||alkylolzircon.com^
 ||allabc.com^
 ||allanswiwet.click^
+||allblock.app^
 ||alldatenow.com^
 ||allegemagnanimityensue.com^
 ||allegemn.com^
@@ -18272,6 +18274,7 @@ browsershots.org#@#.advert_area
 ||alludesexptl.cyou^
 ||allureddefenceculets.cfd^
 ||alluredscrout.com^
+||alluutqafahky.space^
 ||alluviocoiffe.cfd^
 ||allyes.com^
 ||almahsasmalte.com^
@@ -34876,6 +34879,7 @@ browsershots.org#@#.advert_area
 ||ikevxbvgyaued.site^
 ||ikfchkzsqdpmb.online^
 ||ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest^
+||ikgkbzkaxdbxn.website^
 ||ikgqgwyopctjn.site^
 ||ikgvweawtkcqx.online^
 ||ikhvwypuezafp.site^
@@ -36036,6 +36040,7 @@ browsershots.org#@#.advert_area
 ||jaggarymuhlies.com^
 ||jagisjbavpwdj.space^
 ||jaglessscoliid.cyou^
+||jagvbmfhxsioc.space^
 ||jahwgcaskcxdl.space^
 ||jailedliplet.qpon^
 ||jainisttarns.cyou^
@@ -63921,6 +63926,7 @@ browsershots.org#@#.advert_area
 ||ak-is2.net^$document
 ||albonsa.com^$document
 ||alexatracker.com^$document
+||allblock.app^$document
 ||allsportsflix.$document
 ||animeloundry.com^$document
 ||antiadblocksystems.com^$document
@@ -75539,6 +75545,7 @@ cnn.com##.ad-slot-header__wrapper
 goal.com##.ad-slot-live-score
 barandbench.com##.ad-slot-row-m__ad-Wrapper__cusCS
 thedailybeast.com##.ad-slot-shell
+wowcalc.net##.ad-slot:not([data-ad-position$="-sidebar"])
 cnn.com##.ad-slot__ad-wrapper
 freepressjournal.in##.ad-slots
 usnews.com##.ad-spacer__AdSpacer-sc-nwg9sv-0
@@ -77398,7 +77405,7 @@ tvcancelrenew.com##.h-72
 lolalytics.com,thenewdaily.com.au##.h-\[100px\]
 emojipedia.org##.h-\[112px\]
 nextchessmove.com##.h-\[112px\].flex.justify-center
-posemaniacs.com##.h-\[250px\]
+posemaniacs.com,pros.lol##.h-\[250px\]
 freemalaysiatoday.com##.h-\[260px\]
 emojipedia.org##.h-\[282px\]
 op.gg##.h-\[287px\]
@@ -77738,6 +77745,7 @@ bowenislandundercurrent.com,coastreporter.net,delta-optimist.com,griceconnect.co
 newegg.com##.item-sponsored-box
 pocketgamer.com##.item-unit
 presearch.com##.items-center.bg-transparent
+freetv.studio##.items-center.flex-col:has(> div > [rel~="sponsored"])
 businesstoday.in##.itgdAdsPlaceholder
 slidehunter.com##.itm-ads
 itweb.co.za##.itw-ad

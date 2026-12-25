@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612250732
+! Version: 202612250814
 ! Title: EasyPrivacy
-! Last modified: 25 Dec 2026 07:32 UTC
+! Last modified: 25 Dec 2026 08:14 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 6cd8a6e6110b5c4c0d1ccf915031dd6dc8bd22b8
+! Commit: 44fb9de743689188cc495c8bcefca2d4259edda0
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -10628,6 +10628,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tgknt.com^$third-party
 ||thesmilingpencils.com^$third-party
 ||track.robee.tech^$third-party
+||tracker-ec-force.com^$third-party
 ||trackfeed.com^$third-party
 ||uncn.jp^$third-party
 ||valis-cpx.jp^$third-party
@@ -16061,6 +16062,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api-router.kaspersky-labs.com/logger2/metrics/
 ||api-visitor-analytics.intercom.com^
 ||api.audio.com/analytics/event
+||api.browser.lol/*/client/logs
 ||api.channel.io/*/events
 ||api.deepai.org/log_stat
 ||api.doodle.com/data-layer/track
@@ -16625,6 +16627,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||extendoffice.com/analytics.js
 ||extremetech.com/js/ga.js
 ||ezoicanalytics.com/analytics.js
+||ezremove.ai/common/js/ga.js
 ||f.pie.org^
 ||f362.nola.com^
 ||facebook.com/a/bz?

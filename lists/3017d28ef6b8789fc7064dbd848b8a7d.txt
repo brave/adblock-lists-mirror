@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612250635
+! Version: 202612250704
 ! Title: EasyPrivacy
-! Last modified: 25 Dec 2026 06:35 UTC
+! Last modified: 25 Dec 2026 07:04 UTC
 ! Expires: 4 days (update frequency)
-! Commit: d6e2793d3ef22af140b2e3a2d0e159af84866f07
+! Commit: 570a02cda65f3a290f2e482bc115f8dd4b5beb7b
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -3029,7 +3029,6 @@
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
-://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://elqtrk.
 ://fallback.*/collector
@@ -57103,8 +57102,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 @@||datadoghq-browser-agent.com^$script,domain=bbcgoodfood.com|cdn.spatialbuzz.com|dashboard.getdriven.app|espn.com|goindigo.in|hungryroot.com|usa.experian.com|wirecutterstore.nytimes.com
 @@||datadome.monster.com.first-party-js.datadome.co^$script,domain=monster.com
 @@||dc.services.visualstudio.com/v2/track$xmlhttprequest,domain=aiskillsnavigator.microsoft.com
-@@||dd.auspost.com.au/tags.js$script,~third-party
-@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~third-party
 @@||delta.com/dlhome/ruxitagentjs$~third-party
 @@||dishtv.in/scripts/adobeAnalytics.js$~third-party

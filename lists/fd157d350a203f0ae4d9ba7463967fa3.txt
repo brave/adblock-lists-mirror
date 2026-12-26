@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: XF5UfiYBHV2tN5bgjes4qQ
-! Version: 202612261032
+! Checksum: wv8BsMMDSUr/xrI9tw8A4g
+! Version: 202612261111
 ! Title: RU, UA, UZ, KZ
-! Last modified: 26 Dec 2026 10:32 UTC
+! Last modified: 26 Dec 2026 11:11 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -11897,8 +11897,10 @@ tutu.ru###DBdesktopBillboard
 rp5.am,rp5.by,rp5.co.nz,rp5.kz,rp5.md,rp5.ru###FheaderContent > #archiveString ~ div[id]:not([class]):not([id="forecastShort"])
 nday.te.ua###Flash
 onlinemusic.com.ua###GoodVane
+appstorrent.ru###GroupButton > div > a[target="_blank"]
 cheline.com.ua###IUAfinanceBlock
 samods.ru###LeftBox
+appstorrent.ru###OlderVersions > div > a[target="_blank"]
 www.i.ua###Premium
 mult-fan.tv###RKN
 7days.ru,vokrug.tv###RutubeFlyroll
@@ -15056,7 +15058,6 @@ egida.by##.infTable.goods-list
 itvmg.com,rivne1.tv##.info
 image2you.ru##.info > .t_tips2
 interfax.ru##.info-landing-wrap
-appstorrent.ru##.info-sheet-row
 babla.ru##.info-wrapper
 cyberleninka.ru#?#.infoblock > .full:-abp-has(> div[style*="height:"] > div > div[id^="adfox_"])
 galka.if.ua#?#.infoblock:-abp-has(> a.infoblock-count[target="_blank"])

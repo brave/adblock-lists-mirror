@@ -2788,3 +2788,10 @@ vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com,vidhigh-stream.com##+js(js
 ! https://github.com/uBlockOrigin/uAssets/issues/36043
 icy-veins.com##+js(set-local-storage-item, fs.cdi, 0)
 
+! https://github.com/uBlockOrigin/uAssets/issues/36049
+press4tv.st,push2play.st,vidsrc.mov##+js(aopw, LieDetector)
+embedbandit.com##+js(nowoif, _blank)
+player.vidmario.net,vidrock.net##+js(trusted-suppress-native-method, TextEncoder.prototype.encode, /^G2[5-7]\|\d{10}$/)
+||cozygelato.com^
+||polarjulysnow.com^
+||wallabooks.com^

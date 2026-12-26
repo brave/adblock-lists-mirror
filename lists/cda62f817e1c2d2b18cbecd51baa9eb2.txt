@@ -778,3 +778,8 @@ plicy.net##.adMiddleRect2Css
 plicy.net##ins.adsbygoogle[data-ad-client]
 plicy.net##ins.adsbygoogle[data-ad-slot]
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule,from=plicy.net
+
+! https://github.com/uBlockOrigin/uBlock-issues/issues/2347 temp
+rocketnews24.com,soranews24.com,youpouch.com##+js(set-attr, .lazy, src, [data-sco-src])
+rocketnews24.com,soranews24.com,youpouch.com##div[id$="content"] img.lazy:style(opacity: 1 !important;)
+rocketnews24.com,soranews24.com,youpouch.com##div[id^="post-"]:remove-class(hidden_share)

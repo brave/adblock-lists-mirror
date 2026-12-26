@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 1Cx8y4VvTPcrJCPDSsvrVg
-! Version: 202612261002
+! Checksum: XF5UfiYBHV2tN5bgjes4qQ
+! Version: 202612261032
 ! Title: RU, UA, UZ, KZ
-! Last modified: 26 Dec 2026 10:02 UTC
+! Last modified: 26 Dec 2026 10:32 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1757,6 +1757,8 @@ org,net##body.branded:not([id]):not([style]) > #wrapper:not([class]):not([style]
 ! Shkulev Media
 ru##[data-ns-portal] .branding[data-page] {margin-top:unset;width:100%;}
 ! ---
+24tv.ua##html.cdk-global-scrollblock .cdk-overlay-container {display:none;}
+24tv.ua##html.cdk-global-scrollblock {overflow:auto;}
 2ip.io##.content {max-width:100%;}
 avito.ru##[data-element^="beduin-"][data-element$="/public-profile"] [style*="beduin-child-height:"] {height:auto;}
 disk.yandex.*##.public__root {padding-right:inherit;}
@@ -15640,6 +15642,7 @@ cadelta.ru##.no_amp
 27sysday.ru,ojimail.ru,webdiana.ru##.no_ampr
 autogener.ru##.no_gav
 ekaraganda.kz##.no_news
+uaserials.com##.noads-btn
 appstudio.org##.nobo + .box-categories
 forumodua.com##.nobord
 russian-bazaar.com##.nobr
@@ -17329,7 +17332,7 @@ livesport.ru##[aria-label="Партнёрское объявление"]
 kanobu.ru,respawn.media,uznayvse.ru##[aria-label="Реклама"]
 pravda.if.ua##[aria-label="Рекомендований контент"]
 rutube.ru##[aria-label="информационный баннер"]
-profinance.ru##[aria-label^="Реклама"]
+profinance.ru,segodnya.co.il##[aria-label^="Реклама"]
 kurs.com.ua#?#[aria-live] > tr:-abp-has(> .currencycom)
 insite.su##[cellspacing="2"] > tbody > tr > td[bgcolor="#ffffff"][align="center"]
 hotcharts.ru##[class$="_banner"]

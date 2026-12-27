@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 7ftMvFm7QdAvWRI0OaFwgA
-! Version: 202612271112
+! Checksum: 8VinmxFqpaqCIZ0G13394A
+! Version: 202612271132
 ! Title: RU, UA, UZ, KZ
-! Last modified: 27 Dec 2026 11:12 UTC
+! Last modified: 27 Dec 2026 11:32 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -17899,6 +17899,7 @@ pr-people.ru##a[href$=".php"][target="_blank"]
 gofrag.ru##a[href$="/pomoshch"]
 eadaily.com##a[href*="#after_incut"]
 lostfilm.download,lostfilm.life,lostfilm.one,lostfilm.pro,lostfilm.space,lostfilm.today,lostfilm.tv,lostfilm.tw,lostfilm.uno,lostfilm.win,lostfilmtv.site,lostfilmtv.uno,lostfilmtv2.site,lostfilmtv3.site,lostfilmtv5.site##a[href*="&brid="]
+kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
 allfight.ru##a[href*="-pokupka-zhilya-"]
 livesport.ru##a[href*="-tiz"]
 manutd.ru,sportliga.com##a[href*=".ashx?"]
@@ -19162,6 +19163,7 @@ nur.kz##div[class*="sponsorship"]
 apest.ru##div[class*="sredstvo_container_group"]
 dtf.ru##div[class*="steam-pay-widget"]
 www.kinopoisk.ru##div[class*="styles_watchingServices"]
+www.kinopoisk.ru##div[class*="styles_watchingWithBenefits"]
 6sotok-dom.com,ant-top.ru,subsidii.net##div[class*="teaser"]
 prizvanie.su##div[class*="teasers"]
 bigpovar.com,hd-720.biz,menquestions.ru,promtu.ru##div[class*="tizer"]
@@ -19984,6 +19986,7 @@ mozaika.biz#?#div[style]:-abp-has(> a[href]:not([href^="/"]):not([href^="https:/
 kirov-portal.ru#?#div[style]:-abp-has(> ntvk)
 small-games.info#?#div[style]:-abp-has(> p > [href="#hideRekCaption"])
 buhoblik.org.ua##div[style][onclick*="/rizni/"]
+www.kinopoisk.ru##div[style^="--integration-brand-color:"]
 all-sci.net,bib.social,economics.studio,economuch.com,finbook.news,lawbook.online,lawbooks.news,lib.sale,medinfo.live,myzooplanet.ru,pravo.studio,provse.news,psihologia.biz,sci-lib.biz,sci.house,scicenter.online,textbooks.studio,uchebnikfree.com,xn--80aaivjfyj3e.com##div[style^="background-color: rgb(204, 0, 0)"]
 risovach.ru##div[style^="background: url"]
 xn--c1ajfnfb.xn--p1acf##div[style^="background:"][style*="/ple.jpg)"]

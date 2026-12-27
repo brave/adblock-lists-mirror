@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: QBiIuYBRl6WqSvkDPOWDZg
-! Version: 202612272132
+! Checksum: /pyGmJfnQYzPWmvkjRkPvQ
+! Version: 202612272212
 ! Title: RU, UA, UZ, KZ
-! Last modified: 27 Dec 2026 21:32 UTC
+! Last modified: 27 Dec 2026 22:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1768,7 +1768,7 @@ esports.ru##html.overflow-hidden {overflow:auto;}
 ex-fs.net###content {margin-top:0;}
 gamemag.ru#?#.content-row__content:has(p:has-text(erid:)) > p a:not([href^="/"]):not([href^="https://gamemag.ru/"]) {pointer-events:none;color:inherit;}
 hlamer.ru,qanime.ru,sersoap.ru,smartkino.ru,zseek.ru##body {background-color:#596c84;background-image:none;}
-igra.evroopt.by,gamemag.ru##body {overflow:auto;}
+igra.evroopt.by,gamemag.ru,obozrevatel.com##body {overflow:auto;}
 interface31.ru##.ads-top-container {min-height:0;margin-bottom:0;}
 ixbt.com##body {background-image:none;}
 kanobu.ru##a[href*="erid="] {pointer-events:none;color:inherit;}
@@ -15014,6 +15014,7 @@ sakh.com,travelsakhcom.ru##.html5-bp
 hentai-hub.net##.htvad
 echomsk.spb.ru##.huge_banner
 bolshoyulov.ru,fastcarp.ru##.hungry
+finposter.com.ua##.hv-offers
 www.film.ru##.hvk
 reshebnik.com##.hvosting
 inspired.com.ua##.hygge-layout-sidebar
@@ -15457,6 +15458,7 @@ obmenvsem.org##.meti
 torrent10.ru,torrent3.ru,torrent50.ru##.mg
 northern-newspaper.ru#?#.mg-posts-sec:-abp-has(> script)
 winstation.ru##.mg_button
+prostomob.com##.mgid-ad-wrapper
 molbuk.ua#?#.mid_col > b:-abp-contains(РЕКЛАМА)
 profinance.ru##.middle > .right
 allmoldova.com##.middle_banner
@@ -15889,6 +15891,7 @@ ustanovkaos.ru##.post > noindex
 iphones.ru#?#.post > p:-abp-contains(Купить за):-abp-has([target="_blank"])
 iphones.ru#?#.post > p:-abp-has(a[href*="?erid="])
 iphones.ru#?#.post > p:-abp-has(a[href*="utm_campaign"])
+prostomob.com##.post-after-content-ads
 101poisk.ru##.post-banner-bottom
 kyivvlada.com.ua##.post-block
 kot-i-koshka.ru##.post-block > div[id]
@@ -16053,6 +16056,7 @@ friday.ru#?#.rc2:-abp-has(div[id^="adfox_"])
 vsezdorovo.com##.rca-block
 yakutsk.ru##.rca_des
 omastopatii.ru##.rcblo
+prostomob.com##.rcv-ad-wrapper
 midasbox.net##.re-block
 happy-biock.info,happy-block.info,howto-news.info##.read-also__title
 vokrug.tv##.read-more__block
@@ -17511,6 +17515,8 @@ focus.ua,nv86.ru,sovets.net,tvtver.ru##[data-banner]
 sportandbets.com##[data-betting-ad]
 tophotels.ru##[data-bh]
 newsland.com##[data-block-type="ads"]
+finposter.com.ua##[data-block="inline-credit"]
+finposter.com.ua##[data-block="sidebar-credits"]
 bbs-sk.ru##[data-blockid^="app_cms_Blocks"]
 oil-club.ru##[data-blocktitle^="Реклама"]
 minfin.com.ua##[data-bn-slot]
@@ -19431,6 +19437,7 @@ eanews.ru##div[class^="post-"] > section[class^="styled__Wrapper-sc-"]
 tsn24.ru##div[class^="post-banner"]
 pln-pskov.ru##div[class^="pr__news"][style="padding-right: 0 !important;"]
 soft.sibnet.ru##div[class^="programm_block-ad"]
+itnet.com.ua#?#div[class^="r"]:-abp-has(> div[id]:empty:only-child)
 all-sci.net,bib.social,economics.studio,economuch.com,finbook.news,lawbook.online,lawbooks.news,lib.sale,medinfo.live,myzooplanet.ru,pravo.studio,provse.news,psihologia.biz,sci-lib.biz,sci.house,scicenter.online,textbooks.studio,uchebnikfree.com,xn--80aaivjfyj3e.com##div[class^="r"][style*="height:"]
 glavred.info,glavred.net##div[class^="r"][style^="height"][style*="margin:"]
 all-sci.net,bib.social,economics.studio,economuch.com,finbook.news,lawbook.online,lawbooks.news,lib.sale,medinfo.live,myzooplanet.ru,pravo.studio,provse.news,psihologia.biz,sci-lib.biz,sci.house,scicenter.online,textbooks.studio,uchebnikfree.com,xn--80aaivjfyj3e.com##div[class^="r711"]
@@ -19784,6 +19791,7 @@ myhistori.ru##div[id^="pad_bnr_"]
 mix.tj##div[id^="parimatch"]
 piccash.net##div[id^="pcash-block"]
 prostatitanet.com##div[id^="pg-aa-ad"]
+itnet.com.ua##div[id^="phoenix"]
 interfax.ru,sport-interfax.ru##div[id^="pl"][id*="_ban"]
 xn---2--mddxunv8a2esa.xn--p1ai##div[id^="post"] > .tech-info + :empty
 tavrijci.org##div[id^="post-"] > div[class="a-divide-entry"]
@@ -25538,6 +25546,7 @@ sports.ru##.bookmaker-bonus-block
 sports.ru##.bookmaker-bonuses
 sports.ru##.branding-ad-link
 sports.ru##.card-odds
+tribuna.com##.card__bookie-widget
 sports.ru##.columns__alt-column .frame
 sports.ru##.comment-ads
 sports.ru##.comments-list__ad-item
@@ -26362,6 +26371,7 @@ anime777.ru##.first-popup
 berkem.ru##.fixed_link--telegram-group
 oboz.info##.gdpr_messagebar_detail
 gamemag.ru##.gm-install
+finposter.com.ua##.hero-deco
 marieclaire.ru,maximonline.ru,mydecor.ru,parents.ru,psychologies.ru,starhit.ru,the-day.ru,thegirl.ru,vokrugsveta.ru,woman.ru##.in-content-recomendations
 brutaljack.ru##.in.fade.modal
 voprosov-net.ru##.isShow.popup

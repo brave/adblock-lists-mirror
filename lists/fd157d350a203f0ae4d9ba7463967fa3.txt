@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: W7Z9jZdgRHg0v67olpzzLA
-! Version: 202612271602
+! Checksum: en0CvSCe7kDPU4sQqMGdWw
+! Version: 202612271642
 ! Title: RU, UA, UZ, KZ
-! Last modified: 27 Dec 2026 16:02 UTC
+! Last modified: 27 Dec 2026 16:42 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2592,6 +2592,7 @@ _tizers.
 ||akabo.ru^
 ||alawar.ru/onlinegames/*&link=
 ||alfabank.ru/api/banners/$third-party
+||alfapartners.tech^$third-party
 ||aliprofi.ru^$third-party
 ||allnews24.me^$third-party
 ||allnewspoint.com^$third-party
@@ -25613,6 +25614,7 @@ sports.ru##.widget-odds
 sports.ru##.write-post__placeholder:empty
 @@||r.sprts.ru/recommender/|$xmlhttprequest,domain=www.sports.ru
 sports.ru#?#[analytic-id="facts"]:not(:-abp-has(*))
+sports.ru##[app-props-facade]
 sports.ru##[bonus-sum]
 sports.ru##[class*="bookmaker-ratings"]
 cyber.sports.ru##[class*="okko"]

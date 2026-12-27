@@ -9,7 +9,8 @@
 ! GitHub pull requests: https://github.com/uBlockOrigin/uAssets/pulls
 
 ! gplinks all domains (gplinks.co/EWu8)
-@@*$ghide,domain=gplinks.*|skrresults.com
+@@*$ghide,domain=gplinks.co|skrresults.com
+||tracki.click/ads/js/embed.js$script
 skrresults.com##center, .main-content, .myTimerDiv, .myTimer, .SmileyBanner, .myWaitingDiv:others()
 skrresults.com##+js(set, document.hidden, false)
 skrresults.com##+js(aopw, AdBDetected)
@@ -17,7 +18,6 @@ skrresults.com##+js(set, navigator.brave, undefined)
 skrresults.com##+js(trusted-set, document.activeElement, { "value": {"tagName": "IFRAME" }}, runAt, 2)
 skrresults.com##+js(trusted-click-element, '31000, .VerifyBtn, 100, .NextBtn, 33000')
 skrresults.com,gplinks.*,get2.in##+js(rpnt, script, intentUrl;, destination;)
-||tracki.click/ads/js/embed.js$script
 gplinks.*##a.exclude-pop.smartlink, .exclude-pop.quiz-container, #PlayQuiz, #quiz-frame, .exclude-popad
 gplinks.*##+js(set, blurred, false)
 gplinks.*##+js(aopr, clickCount)

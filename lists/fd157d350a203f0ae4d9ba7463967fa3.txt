@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: /x1rxmiNBGpHWmvxDZ1xtQ
-! Version: 202612281313
+! Checksum: TVDFbGiuMOzh56qXZY3LkA
+! Version: 202612281332
 ! Title: RU, UA, UZ, KZ
-! Last modified: 28 Dec 2026 13:13 UTC
+! Last modified: 28 Dec 2026 13:32 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -25648,6 +25648,7 @@ sports.ru##[data-type="reklama"]
 sports.ru##[id*="ScriptRoot"]
 sports.ru##[id^="dfp-fullscreen-"]
 sports.ru##[id^="unit_"]
+sports.ru##[match-id][app-props-facade]
 sports.ru##[src*="/supertop-iframe/"]
 sports.ru##[type="bookmaker-bonus"]
 sports.ru##a#sitewrapper[href][target="_blank"][style*="cursor"]

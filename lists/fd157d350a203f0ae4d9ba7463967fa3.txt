@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: KwOZ8JDwuLB7a1yLLHtdwg
-! Version: 202612291512
+! Checksum: sma6/DdFqiM9Nw6HZ32t4w
+! Version: 202612291542
 ! Title: RU, UA, UZ, KZ
-! Last modified: 29 Dec 2026 15:12 UTC
+! Last modified: 29 Dec 2026 15:42 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -17620,6 +17620,7 @@ radiosputnik.ru##[data-type="banner"]
 dotabuff.com##[data-type="elo-placement"]
 historyrusedu.ru##[data-uk-grid-match*="target"]
 libertycity.net,libertycity.ru##[data-umami-event*="Brand"]
+ixbt.com,ixbt.games,ixbt.pro##[data-unit]
 nv.ua##[data-unit_type="bnr"]
 conversion.im##[data-url*="/banners/"]
 shuba.life##[data-v-app] button[tabindex]
@@ -19529,6 +19530,7 @@ news.pn##div[class^="za-columns-"]
 vk.com,vk.ru##div[data-ad-view]
 vk.com,vk.ru##div[data-ad]
 ~m.vk.com,vk.com##div[data-ads]
+ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
 tonkosti.ru##div[data-antares="true"]
 hellomagazine.com##div[data-api="/API/banners"]
 tut.by##div[data-atom-marker="kupi_block"]
@@ -21779,7 +21781,6 @@ igdz1.ru^$script,domain=igdz.ru
 ||e-flash.com.ua/templates/historylost/images/demo/
 ||e-ink-reader.ru/adb/
 ||e-libra.ru/modules/*offers/
-||e.radikal.host/*.$document
 ||eadaily.com/i/ad/$image
 ||easytrack.pro/
 ||echomsk.static-storage.net/**&block=$script
@@ -25219,6 +25220,7 @@ ferra.ru,letidor.ru,moslenta.ru,motor.ru,passion.ru,quto.ru,secretmag.ru,wmj.ru#
 moslenta.ru##.lb-ad-visible + div:not([data-qa="partner-wrapper"])
 news.rambler.ru##.linkitbe-content-container script + div:empty
 gazeta.press,gazeta.ru##.m_zen
+championat.com,championat.ru##.mc-banner
 lenta.news,lenta.ru##.olympiad
 lenta.news,lenta.ru##.promo-block
 championat.com,championat.ru##.recommender-block ~ .banner + div:not([class*="comments"])

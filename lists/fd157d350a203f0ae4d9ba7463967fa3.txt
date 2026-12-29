@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: KQbrergFQLcyj18JQ3iyNQ
-! Version: 202612291042
+! Checksum: JfWBUS8qC7wjiuiByWukLg
+! Version: 202612291103
 ! Title: RU, UA, UZ, KZ
-! Last modified: 29 Dec 2026 10:42 UTC
+! Last modified: 29 Dec 2026 11:03 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -12942,10 +12942,7 @@ trend-city.ru###sp-left
 igra-prestoloff.cx#?##sp-right > .sp-inner > .module:-abp-has([id*="ScriptRoot"])
 igra-prestoloff.cx#?##sp-right > .sp-inner > .module:-abp-has([onerror])
 gamegpu.com,hi.dn.ua,slavinfo.dn.ua###sp-top-banners
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([aria-label^="Вам видны"])
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([data-testid="feed_replaced_item_notify_modal"])
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
+vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 rebill.me###space
 rebill.me###space + a[target="_blank"]
 31tv.ru###special-link
@@ -25993,7 +25990,7 @@ tv.yandex.ru,tv.yandex.*##script[nonce] + script[nonce] + div[class]
 dzen.ru###branded-banner
 dzen.ru##.adv-skeleton___main
 dzen.ru##.climate-calendar-container > .climate-calendar-container__content ~ div
-dzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
+dzen.ru,sportsdzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
 dzen.ru##.mini-suggest__popup-extra .slices
 dzen.ru##[aria-label^="Peкл"]
 dzen.ru##[aria-label^="Карточк"][aria-label*=" p"][aria-label*="кл"]

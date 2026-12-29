@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612290913
+! Version: 202612290943
 ! Title: EasyPrivacy
-! Last modified: 29 Dec 2026 09:13 UTC
+! Last modified: 29 Dec 2026 09:43 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 02989903bbc387194ce2c787a20c79a2fc5a813b
+! Commit: 1e7a33e4bb94273d6b67e1d67795976eccce39b9
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -11062,6 +11062,12 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ade.googlesyndication.com^
 ||adfox.yandex.ru^
 ||adlog.com.com^
+||adnz.co/api/ws-clickstream-collector/
+||adnz.co/api/ws-convey/
+||adnz.co/api/ws-visitor/
+||adnz.co/cis/
+||adnz.co/semantiq/
+||adnz.co/yaleo/track/
 ||adobedc.net/collector/
 ||adora-cdn.com/adora-start.js
 ||ads-tracking.beop.io^
@@ -11661,6 +11667,10 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn-js.xyz/code?
 ||cdn-staging.delivr.ai/pixels/
 ||cdn.9gtb.com^
+||cdn.adnz.co/channel-host/
+||cdn.adnz.co/convey-scripts/
+||cdn.adnz.co/oneid/
+||cdn.adnz.co/viewability-tracker/
 ||cdn.app.cfigroup.com/webmon/$script
 ||cdn.clkmc.com/cmc.js
 ||cdn.cuty.io/fps.js

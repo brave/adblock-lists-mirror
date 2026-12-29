@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612291341
+! Version: 202612291403
 ! Title: EasyList
-! Last modified: 29 Dec 2026 13:41 UTC
+! Last modified: 29 Dec 2026 14:03 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 2728592205ec6ce6cdf6d238d67b08102349d8f0
+! Commit: d9303e7bb37fb0479de9c341c1b4da911fe68962
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -878,6 +878,8 @@ wss://www.*.xyz/ws^$third-party
 /in/track?data=
 /senddata?site=banner
 /senddata?site=inpage
+! NameSilo ab1n.net CNAME adserver
+/splash.php?*idzone=
 ! propu.sh variants
 /ntfc.php?$script
 ! Clickadu servers
@@ -5419,6 +5421,7 @@ _800x80_
 ###upper_advertising
 ###upper_small_ad
 ###upperad
+###vastnode
 ###velsof_wheel_container
 ###vert-ads
 ###vertAd2
@@ -51066,6 +51069,7 @@ browsershots.org#@#.advert_area
 ||rgptquqzyktxd.site^
 ||rgq3z5qwegpg5nge.cfd^
 ||rgqneyzmihvdg.space^
+||rgqrtkgchowiy.website^
 ||rgsampwohebpr.space^
 ||rgsleocqgek.com^
 ||rgsoxfrxdalom.website^
@@ -63378,6 +63382,7 @@ browsershots.org#@#.advert_area
 ||ycudnnaaoxwuo.space^
 ||ycuhegvfjtifp.site^
 ||ycuixpwkugaot.space^
+||ycuyzvhjqmjso.space^
 ||ycvhkfhflhirq.online^
 ||ycwkyxuspaxhm.space^
 ||ycwsiwxfokyhn.site^
@@ -73329,6 +73334,7 @@ browsershots.org#@#.advert_area
 ||s.bussyhunter.com^
 ||s.dsabva.com^
 ||s.dsnucs.com^
+||s.oiquencdy.click^
 ||saboom.com.pccdn.com^*/banner/
 ||sakuralive.com/dynamicbanner/
 ||scoreland.com/banner/

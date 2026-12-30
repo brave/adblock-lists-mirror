@@ -1598,6 +1598,7 @@ picnob.com##.slimlay
 7daystodie-servers.com#@#.ad-slot:not(.adsbox):not(.adsbygoogle)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/33716
+net11.cc##+js(rmnt, script, onerror, includes, '"error"')
 net11.cc##+js(set, HTMLImageElement.prototype.onerror, undefined)
 net11.cc##+js(set, HTMLScriptElement.prototype.onerror, undefined)
 net11.cc##+js(nowoif, _blank)
@@ -2823,3 +2824,9 @@ traingon.org##+js(rmnt, script, .offsetWidth)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/36062
 bevolt.com##+js(acs, fetch, __purposefulCheck)
+
+! https://github.com/uBlockOrigin/uAssets/issues/36132
+thothd.com##+js(nostif, innerText, 2000)
+||thothd.com/ads/native/
+thothd.com##.thd-nat1
+thothd.com##.nt-ad

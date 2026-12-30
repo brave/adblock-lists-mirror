@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: g89lVUicy7sQPJX2bK2kZw
-! Version: 202612300832
+! Checksum: +UzKWAlNPoFiwQSqa6sLIw
+! Version: 202612300912
 ! Title: RU, UA, UZ, KZ
-! Last modified: 30 Dec 2026 08:32 UTC
+! Last modified: 30 Dec 2026 09:12 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1812,7 +1812,8 @@ stranamam.ru##.n-main-branding-container {margin-top:0;}
 stratege.ru###globalcontent {margin-top:0;padding-top:0;}
 stratege.ru##.above_body {margin-bottom:0;}
 ukrinform.ua##html[style*="overflow: hidden;"] {overflow:auto;}
-www.ixbt.com##html:not(.dark) > body {background-color:inherit}
+www.ixbt.com##html:not([data-design="classic"]) > body {background-color:inherit;}
+www.ixbt.com##html[data-design="classic"] > body {background-color:#ffffff;}
 www.kinopoisk.ru###__next [data-test-id="header"] + div > [data-tid]:first-child {min-height:0;}
 www.kinopoisk.ru##[data-tid="a913e1e7"] {min-height:0;}
 www.kinopoisk.ru##body[class*="body"] {overflow:auto;}
@@ -14172,6 +14173,7 @@ info.sibnet.ru##.branding-wrapper > a
 prophotos.ru##.branding:not(body)
 citydog.by##.brandingBottom
 citydog.by##.brandingTop
+ixbt.com##.branding__disclosure
 prophotos.ru##.branding__footer
 china-review.com.ua,meat-expert.ru##.branding_adv
 tut.by##.branding_bottom_links
@@ -21409,7 +21411,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||av.by/imag*/branding/
 ||avata.ru/images/240x400.png
 ||avata.ru/windows.gif
-||avatars.mds.yandex.net/get-adfox-content/$domain=abw.by
+||avatars.mds.yandex.net/get-adfox-content/$domain=abw.by|ixbt.com|ixbt.games|ixbt.pro
 ||avensis-club.ru/images/R/
 ||aviafly.ru/js|
 ||avianews.ru/c/?
@@ -22237,10 +22239,12 @@ igdz1.ru^$script,domain=igdz.ru
 ||ivi.ru/branding/
 ||ivi.ru/player/*autostart$subdocument,domain=moevideo.net|playreplay.net|playvideolink.com|videochart.net
 ||iviche.com/images/commertials/
+||ixbt.*/build/earlyhb/early-ads-adfox-
 ||ixbt.*/cgi-bin/banqs.cgi
 ||ixbt.com/branding/
 ||ixbt.online/banners/
 ||ixbt.online^*/brandings/
+||ixbt.su/ixbt-images/
 ||iz.ru^*/banners/
 ||izgr.ru/files/*.gif|$image
 ||izvestia.kiev.ua/assets/img/*banner
@@ -24091,7 +24095,7 @@ igdz1.ru^$script,domain=igdz.ru
 ! запросы
 ! ловушка для обфускации дзена: главная, статьи, новости, погода
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/(?:[^/?0-9]*[0-9]){5}[^/?]*(?:\?.*)?$/$script
-/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|main|mob|mobe|mod|mode)\.bundle\..*$/$script
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|core|main|mob|mod|mode)\.bundle\..*$/$script
 ://dzen.ru/pogoda/$script,xmlhttprequest
 ||dzen.ru/a/$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
 ||dzen.ru/articles$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
@@ -24693,6 +24697,7 @@ dzen.ru,sportsdzen.ru##[id*="_R-F-"]
 dzen.ru,sportsdzen.ru##[id*="_R-G-"]
 dzen.ru,sportsdzen.ru##[id*="_R-H-"]
 dzen.ru,sportsdzen.ru##[id*="_R-I-"]
+dzen.ru,sportsdzen.ru##[id*="_R-K-"]
 dzen.ru,sportsdzen.ru##[id*="_R-N-"]
 dzen.ru,sportsdzen.ru##[id*="_R-Q-"]
 dzen.ru,sportsdzen.ru##[id*="_R-T-"]

@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701010227
+! Version: 202701010313
 ! Title: EasyPrivacy
-! Last modified: 01 Jan 2027 02:27 UTC
+! Last modified: 01 Jan 2027 03:13 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 1522a01f9fb033184132a2552dcc9753f94506e5
+! Commit: 9d3d2787283c3fd93c7a021f6db418669cc3b8d5
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -23,6 +23,8 @@
 &event_name=view_item_list&
 &EventType=DataDealImpression&
 &EventType=Impression&
+&gtm=*&cx=
+&gtm=*&gcd=
 &gtm=*&tag_exp=
 &hitType=pageview&
 &http_referer=$script,xmlhttprequest,domain=~biletomat.pl|~facebook.com|~jobscore.com

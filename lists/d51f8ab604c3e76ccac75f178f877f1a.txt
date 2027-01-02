@@ -1,6 +1,6 @@
 ! Title: filterslists-KO classic (uBO)
 ! Description: uBlock Origin용 filterslists-KO 클래식 필터 리스트입니다. 한국어권 웹 페이지 및 앱에 있는 광고와 거부되지 않은 안티 애드블록을 차단합니다.
-! Version: 2027.20820.0
+! Version: 2026.20818.1
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/FilteringDev/filterslists-KO
 ! Licence: https://github.com/FilteringDev/filterslists-KO/blob/master/LICENSE
@@ -742,9 +742,6 @@ nightofpeace.com,ilovebees.io##.e-grid.e-con-full.e-con.e-child:has(a[target="_b
 ||prod.danawa.com/info/ajax/getPowerClickProductList.ajax.php
 ||prod.danawa.com/bridge/loadingBridgePowerClick.php$document
 !
-||humoruniv.com/board/boardexp/place_ajax.html
-||humoruniv.com/board/boardexp/goods.html
-||humoruniv.com/board/boardexp/ad_count.html
 ||danawa.com/api/ad/
 ||mymuse.chat^$subdocument
 ||ilbe.com/dealcard$subdocument
@@ -3843,7 +3840,6 @@ watchfreejavonline.co##+js(acis, popMagic.init)
 apycsports.com##*[class*="not_cookie"]:remove-class(not_cookie)
 banhub.xyz##*[class*="backdrop-blur-lg"]:remove-class(backdrop-blur-lg)
 ! m.humoruniv.com
-m.humoruniv.com##+js(acis, MutationObserver, setup_adsense_fallback)
 m.humoruniv.com##+js(set, setup_adsense_fallback, noopFunc)
 m.humoruniv.com##+js(rmnt, script, /run[\s\S]*?data[\s\S]*?OnClick[\s\S]*?ad\d_/)
 m.humoruniv.com##+js(set, list_end_run_read_top_boom, noopFunc)
